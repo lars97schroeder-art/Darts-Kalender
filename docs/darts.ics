@@ -44,6 +44,44 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:luke-littler-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261211T221500
+DTEND;TZID=Europe/Zurich:20261211T231500
+SUMMARY:Luke Littler - Kist (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Littler vs. Christian Kist\nZeit in Schweizer Lokalzeit. Quelle: ht
+ tps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Littler - Kist (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:james-wade-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261212T221500
+DTEND;TZID=Europe/Zurich:20261212T231500
+SUMMARY:James Wade - Greaves (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nJames Wade vs. Beau Greaves\nZeit in Schweizer Lokalzeit. Quelle: https:
+ //www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:James Wade - Greaves (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gabriel-clemens-1-runde@darts-wm-2027
 DTSTAMP:20261213T120000Z
 LAST-MODIFIED:20261213T120000Z
@@ -82,6 +120,82 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:gian-van-veen-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261213T221500
+DTEND;TZID=Europe/Zurich:20261213T231500
+SUMMARY:Gian van Veen - Krueger (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGian van Veen vs. Fred Krueger\nZeit in Schweizer Lokalzeit. Quelle: htt
+ ps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gian van Veen - Krueger (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ross-smith-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261214T221500
+DTEND;TZID=Europe/Zurich:20261214T231500
+SUMMARY:Ross Smith - Rodriguez (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRoss Smith vs. Rusty Rodriguez\nZeit in Schweizer Lokalzeit. Quelle: htt
+ ps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ross Smith - Rodriguez (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jonny-clayton-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261215T221500
+DTEND;TZID=Europe/Zurich:20261215T231500
+SUMMARY:Jonny Clayton - Hunt (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nJonny Clayton vs. Joe Hunt\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jonny Clayton - Hunt (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luke-humphries-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261216T221500
+DTEND;TZID=Europe/Zurich:20261216T231500
+SUMMARY:Luke Humphries - Bates (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Humphries vs. Owen Bates\nZeit in Schweizer Lokalzeit. Quelle: http
+ s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Humphries - Bates (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:niko-springer-1-runde@darts-wm-2027
 DTSTAMP:20261213T120000Z
 LAST-MODIFIED:20261213T120000Z
@@ -101,6 +215,25 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:stephen-bunting-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261217T164500
+DTEND;TZID=Europe/Zurich:20261217T174500
+SUMMARY:Stephen Bunting - Sakai (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nStephen Bunting vs. Motomu Sakai\nZeit in Schweizer Lokalzeit. Quelle: h
+ ttps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stephen Bunting - Sakai (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:paul-krohne-1-runde@darts-wm-2027
 DTSTAMP:20261213T120000Z
 LAST-MODIFIED:20261213T120000Z
@@ -116,6 +249,25 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Paul Krohne - Brooks (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gerwyn-price-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261217T221500
+DTEND;TZID=Europe/Zurich:20261217T231500
+SUMMARY:Gerwyn Price - Smith (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGerwyn Price vs. Raymond Smith\nZeit in Schweizer Lokalzeit. Quelle: htt
+ ps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gerwyn Price - Smith (1. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -159,20 +311,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:martin-schindler-1-runde@darts-wm-2027
-DTSTAMP:20261213T120000Z
-LAST-MODIFIED:20261213T120000Z
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
 DTSTART;TZID=Europe/Zurich:20261218T164500
 DTEND;TZID=Europe/Zurich:20261218T174500
-SUMMARY:Martin Schindler - Vandenbogaerde (1. Runde)
+SUMMARY:Martin Schindler - M.Vandenbogaerde (1. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nMartin Schindler vs. Mario Vandenbogaerde\nZeit in Schweizer Lokalzeit. 
- Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nMartin Schindler vs. M.Vandenbogaerde\nZeit in Schweizer Lokalzeit. Quel
+ le: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Martin Schindler - Vandenbogaerde (1. Runde)
+DESCRIPTION:Martin Schindler - M.Vandenbogaerde (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-van-gerwen-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261218T221500
+DTEND;TZID=Europe/Zurich:20261218T231500
+SUMMARY:Michael van Gerwen - Marques (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nMichael van Gerwen vs. Jose Marques\nZeit in Schweizer Lokalzeit. Quelle
+ : https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Michael van Gerwen - Marques (1. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -192,6 +363,45 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ricardo Pietreczko - Klose (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nathan-aspinall-1-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261219T221500
+DTEND;TZID=Europe/Zurich:20261219T231500
+SUMMARY:Nathan Aspinall - van Schie (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nNathan Aspinall vs. Jimmy van Schie\nZeit in Schweizer Lokalzeit. Quelle
+ : https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nathan Aspinall - van Schie (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luke-littler-2-runde@darts-wm-2027
+DTSTAMP:20261213T130302Z
+LAST-MODIFIED:20261213T130302Z
+DTSTART;TZID=Europe/Zurich:20261220T134500
+DTEND;TZID=Europe/Zurich:20261220T144500
+SUMMARY:Luke Littler - Sevada (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Littler vs. Adam Sevada\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
+ e kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://ww
+ w.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Littler - Sevada (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

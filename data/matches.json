@@ -58,11 +58,12 @@
     },
     "Martin Schindler|1. Runde": {
       "player": "Martin Schindler",
-      "opponent": "Mario Vandenbogaerde",
+      "opponent": "M.Vandenbogaerde",
       "round": "1. Runde",
       "date": "2026-12-18",
       "time": "16:45",
-      "updated": "20261213T120000Z"
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
     },
     "Ricardo Pietreczko|1. Runde": {
       "player": "Ricardo Pietreczko",
@@ -87,6 +88,105 @@
       "date": "2026-12-23",
       "time": "22:15",
       "updated": "20261213T120000Z"
+    },
+    "Luke Littler|1. Runde": {
+      "player": "Luke Littler",
+      "opponent": "Christian Kist",
+      "round": "1. Runde",
+      "date": "2026-12-11",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "James Wade|1. Runde": {
+      "player": "James Wade",
+      "opponent": "Beau Greaves",
+      "round": "1. Runde",
+      "date": "2026-12-12",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Gian van Veen|1. Runde": {
+      "player": "Gian van Veen",
+      "opponent": "Fred Krueger",
+      "round": "1. Runde",
+      "date": "2026-12-13",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Ross Smith|1. Runde": {
+      "player": "Ross Smith",
+      "opponent": "Rusty Rodriguez",
+      "round": "1. Runde",
+      "date": "2026-12-14",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Jonny Clayton|1. Runde": {
+      "player": "Jonny Clayton",
+      "opponent": "Joe Hunt",
+      "round": "1. Runde",
+      "date": "2026-12-15",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Luke Humphries|1. Runde": {
+      "player": "Luke Humphries",
+      "opponent": "Owen Bates",
+      "round": "1. Runde",
+      "date": "2026-12-16",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Stephen Bunting|1. Runde": {
+      "player": "Stephen Bunting",
+      "opponent": "Motomu Sakai",
+      "round": "1. Runde",
+      "date": "2026-12-17",
+      "time": "16:45",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Gerwyn Price|1. Runde": {
+      "player": "Gerwyn Price",
+      "opponent": "Raymond Smith",
+      "round": "1. Runde",
+      "date": "2026-12-17",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Michael van Gerwen|1. Runde": {
+      "player": "Michael van Gerwen",
+      "opponent": "Jose Marques",
+      "round": "1. Runde",
+      "date": "2026-12-18",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Nathan Aspinall|1. Runde": {
+      "player": "Nathan Aspinall",
+      "opponent": "Jimmy van Schie",
+      "round": "1. Runde",
+      "date": "2026-12-19",
+      "time": "22:15",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
+    },
+    "Luke Littler|2. Runde": {
+      "player": "Luke Littler",
+      "opponent": "Adam Sevada",
+      "round": "2. Runde",
+      "date": "2026-12-20",
+      "time": "13:45",
+      "src": "darts1.de",
+      "updated": "20261213T130302Z"
     }
   }
 }
