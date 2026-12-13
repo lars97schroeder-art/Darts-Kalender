@@ -315,7 +315,7 @@ DTSTAMP:20261213T130302Z
 LAST-MODIFIED:20261213T130302Z
 DTSTART;TZID=Europe/Zurich:20261218T164500
 DTEND;TZID=Europe/Zurich:20261218T174500
-SUMMARY:Martin Schindler - M.Vandenbogaerde (1. Runde)
+SUMMARY:Martin Schindler - Vandenbogaerde (1. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nMartin Schindler vs. M.Vandenbogaerde\nZeit in Schweizer Lokalzeit. Quel
  le: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
@@ -324,7 +324,7 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Martin Schindler - M.Vandenbogaerde (1. Runde)
+DESCRIPTION:Martin Schindler - Vandenbogaerde (1. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

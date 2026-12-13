@@ -7,7 +7,7 @@ Automatisch aktualisierter Kalender (Zeitzone Europe/Zurich, Erinnerung 30 Min. 
 
 **Abonnieren auf dem iPhone:** in Safari öffnen und „Abonnieren“ tippen:
 
-webcal://lars97schroeder-art.github.io/darts-kalender/darts.ics
+webcal://lars97schroeder-art.github.io/Darts-Kalender/darts.ics
 
 Jede Stunde holt GitHub die aktuellen Startzeiten (darts1.de, Sofascore) und ergänzt neue Spiele.
 Spieler ändern: `data/players.json` bearbeiten.

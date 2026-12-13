@@ -180,7 +180,10 @@ VTIMEZONE = [
 
 
 def surname(full):
-    """Nachname: alles nach dem Vornamen bzw. Initial ('J. van der Velde' -> 'van der Velde')."""
+    """Nachname: 'Beau Greaves' -> 'Greaves', 'J. van der Velde' / 'M.Vandenbogaerde' -> ohne Initial."""
+    without_initials = re.sub(r"^(?:[A-ZÄÖÜ]\.\s*)+", "", full)
+    if without_initials != full:
+        return without_initials
     return full.split(" ", 1)[-1]
 
 
