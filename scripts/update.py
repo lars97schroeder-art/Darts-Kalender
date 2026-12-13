@@ -129,10 +129,17 @@ def clean_name(s):
     return re.sub(r"\s+", " ", s).strip(" -–—|:")
 
 
-def source_darts1(html):
+def source_darts1(html, debug=False):
     tp = TextLines()
     tp.feed(html)
     tp.flush()
+    if debug:  # Diagnose: Aufbau der Seite im Log zeigen
+        print(f"--- darts1.de: {len(html)} Zeichen, {len(tp.lines)} Textzeilen ---")
+        shown = [l for l in tp.lines if TIME_RE.search(l) or DATE_RE.search(l) or "Hopp" in l]
+        for l in shown[:120]:
+            print("   |", l[:200])
+        i = html.find("Hopp")
+        print("--- HTML um 'Hopp' ---\n", html[max(0, i - 1500):i + 500] if i >= 0 else html[:2000])
     out, cur_date, cur_round = [], None, None
     for line in tp.lines:
         dm = DATE_RE.search(line)
@@ -291,8 +298,11 @@ def main():
         raw += source_darts1(Path(sys.argv[1]).read_text(encoding="utf-8"))
     else:
         try:
-            r = source_darts1(fetch(DARTS1))
+            page = fetch(DARTS1)
+            r = source_darts1(page)
             print(f"darts1.de: {len(r)} Paarungen erkannt")
+            if not r:
+                source_darts1(page, debug=True)
             raw += r
         except Exception as e:
             print(f"darts1.de nicht abrufbar: {e}")
