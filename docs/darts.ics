@@ -1,0 +1,235 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//darts-wm-kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Darts-WM 2026/27
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:max-hopp-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261211T211500
+DTEND;TZID=Europe/Zurich:20261211T221500
+SUMMARY:Max Hopp - Ritchie (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nMax Hopp vs. Greg Ritchie\nZeit in Schweizer Lokalzeit. Quelle: darts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Max Hopp - Ritchie (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gabriel-clemens-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261212T231500
+DTEND;TZID=Europe/Zurich:20261213T001500
+SUMMARY:Gabriel Clemens - Cuming (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGabriel Clemens vs. Mal Cuming\nZeit in Schweizer Lokalzeit. Quelle: dar
+ ts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gabriel Clemens - Cuming (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lukas-wenig-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261213T211500
+DTEND;TZID=Europe/Zurich:20261213T221500
+SUMMARY:Lukas Wenig - Pruim (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLukas Wenig vs. Vicky Pruim\nZeit in Schweizer Lokalzeit. Quelle: darts1
+ .de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lukas Wenig - Pruim (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:niko-springer-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261216T231500
+DTEND;TZID=Europe/Zurich:20261217T001500
+SUMMARY:Niko Springer - Bissell (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nNiko Springer vs. Tom Bissell\nZeit in Schweizer Lokalzeit. Quelle: dart
+ s1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Niko Springer - Bissell (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:paul-krohne-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261217T201500
+DTEND;TZID=Europe/Zurich:20261217T211500
+SUMMARY:Paul Krohne - Brooks (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nPaul Krohne vs. Bradley Brooks\nZeit in Schweizer Lokalzeit. Quelle: dar
+ ts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paul Krohne - Brooks (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ricky-evans-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261217T231500
+DTEND;TZID=Europe/Zurich:20261218T001500
+SUMMARY:Ricky Evans - Pilgrim (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRicky Evans vs. Darryl Pilgrim\nZeit in Schweizer Lokalzeit. Quelle: dar
+ ts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ricky Evans - Pilgrim (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leon-weber-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261218T144500
+DTEND;TZID=Europe/Zurich:20261218T154500
+SUMMARY:Leon Weber - Joyce (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLeon Weber vs. Ryan Joyce\nZeit in Schweizer Lokalzeit. Quelle: darts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leon Weber - Joyce (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:martin-schindler-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261218T164500
+DTEND;TZID=Europe/Zurich:20261218T174500
+SUMMARY:Martin Schindler - Vandenbogaerde (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nMartin Schindler vs. Mario Vandenbogaerde\nZeit in Schweizer Lokalzeit. 
+ Quelle: darts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Martin Schindler - Vandenbogaerde (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ricardo-pietreczko-1-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261219T211500
+DTEND;TZID=Europe/Zurich:20261219T221500
+SUMMARY:Ricardo Pietreczko - Klose (1. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRicardo Pietreczko vs. Daniel Klose\nZeit in Schweizer Lokalzeit. Quelle
+ : darts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ricardo Pietreczko - Klose (1. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gabriel-clemens-2-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261220T201500
+DTEND;TZID=Europe/Zurich:20261220T211500
+SUMMARY:Gabriel Clemens - Greaves (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGabriel Clemens vs. Beau Greaves\nVORLÄUFIG: Die Reihenfolge ab der 2. 
+ Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: darts1
+ .de
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gabriel Clemens - Greaves (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-hopp-2-runde@darts-wm-2027
+DTSTAMP:20261213T120000Z
+LAST-MODIFIED:20261213T120000Z
+DTSTART;TZID=Europe/Zurich:20261223T221500
+DTEND;TZID=Europe/Zurich:20261223T231500
+SUMMARY:Max Hopp - Nijman (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nMax Hopp vs. Wessel Nijman\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: darts1.de
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Max Hopp - Nijman (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
