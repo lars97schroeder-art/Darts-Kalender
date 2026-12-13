@@ -13,11 +13,13 @@ import unicodedata
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from html import unescape
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PLAYERS = ROOT / "data" / "players.json"
 MATCHES = ROOT / "data" / "matches.json"
+NAMES = ROOT / "data" / "names.json"
 ICS = ROOT / "docs" / "darts.ics"
 FIRST_DAY, LAST_DAY = date(2026, 12, 11), date(2027, 1, 3)
 DARTS1 = "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php"
@@ -179,15 +181,33 @@ VTIMEZONE = [
 ]
 
 
-def surname(full):
-    """Nachname: 'Beau Greaves' -> 'Greaves', 'J. van der Velde' / 'M.Vandenbogaerde' -> ohne Initial."""
-    without_initials = re.sub(r"^(?:[A-ZÄÖÜ]\.\s*)+", "", full)
-    if without_initials != full:
-        return without_initials
-    return full.split(" ", 1)[-1]
+INITIAL_RE = re.compile(r"^((?:[A-ZÄÖÜ]\.\s*)+)(.+)$")
 
 
-def build_ics(store):
+def full_names(raw, overrides):
+    """Abgekürzte Namen ('M.Vandenbogaerde') zu vollen Namen auflösen:
+    zuerst names.json, sonst ein eindeutig passender voller Name von derselben Seite."""
+    known = {x for r in raw for x in (r["a"], r["b"]) if not INITIAL_RE.match(x)}
+
+    def resolve(name):
+        if name in overrides:
+            return overrides[name]
+        m = INITIAL_RE.match(name)
+        if not m:
+            return name
+        first, last = m.group(1)[0], m.group(2).strip()
+        hits = [k for k in known if k.endswith(" " + last) and k.startswith(first)]
+        if len(hits) == 1:
+            return hits[0]
+        print(f"HINWEIS: Voller Name für '{name}' unbekannt – bitte in data/names.json eintragen.")
+        return name
+
+    for r in raw:
+        r["a"], r["b"] = resolve(r["a"]), resolve(r["b"])
+    return raw
+
+
+def build_ics(store, now_local):
     out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wm-kalender//DE",
            "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
            "X-WR-CALNAME:Darts-WM 2026/27", "X-WR-TIMEZONE:Europe/Zurich",
@@ -196,7 +216,9 @@ def build_ics(store):
         start = datetime.strptime(f"{m['date']} {m['time']}", "%Y-%m-%d %H:%M")
         long_match = ROUND_ORDER.index(m["round"]) >= 2
         end = start + timedelta(hours=1, minutes=30 if long_match else 0)
-        title = f"{m['player']} - {surname(m['opponent'])} ({m['round']})"
+        if end + timedelta(hours=1) < now_local:  # gespielte Matches nicht mehr anzeigen
+            continue
+        title = f"{m['player']} - {m['opponent']} ({m['round']})"
         tentative = m["round"] != "1. Runde"
         note = "VORLÄUFIG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\n" if tentative else ""
         desc = (f"PDC World Darts Championship 2026/27, Alexandra Palace London.\n"
@@ -224,7 +246,10 @@ def main():
     except Exception as e:
         print(f"darts1.de nicht abrufbar: {e}")
         html = ""
-    raw = source_darts1(html)
+    overrides = json.loads(NAMES.read_text(encoding="utf-8"))["names"]
+    raw = full_names(source_darts1(html), overrides)
+    for m in store.values():  # auch schon gespeicherte Kurz-Namen ersetzen
+        m["opponent"] = overrides.get(m["opponent"], m["opponent"])
     print(f"darts1.de: {len(raw)} Paarungen erkannt")
     found = assign(raw, players)
     print(f"{len(found)} Matches unserer Spieler:")
@@ -238,8 +263,11 @@ def main():
         MATCHES.write_text(json.dumps({"matches": store}, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
     ICS.parent.mkdir(exist_ok=True)
-    ICS.write_text(build_ics(store), encoding="utf-8", newline="")
-    print(f"{len(store)} Termine in {ICS.relative_to(ROOT)}")
+    now_local = datetime.now(ZoneInfo("Europe/Zurich")).replace(tzinfo=None)
+    ics = build_ics(store, now_local)
+    ICS.write_text(ics, encoding="utf-8", newline="")
+    print(f"{ics.count('BEGIN:VEVENT')} kommende Termine in {ICS.relative_to(ROOT)} "
+          f"({len(store)} insgesamt bekannt)")
 
 
 if __name__ == "__main__":
