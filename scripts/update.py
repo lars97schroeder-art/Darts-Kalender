@@ -138,8 +138,9 @@ def source_darts1(html, debug=False):
         shown = [l for l in tp.lines if TIME_RE.search(l) or DATE_RE.search(l) or "Hopp" in l]
         for l in shown[:120]:
             print("   |", l[:200])
-        i = html.find("Hopp")
-        print("--- HTML um 'Hopp' ---\n", html[max(0, i - 1500):i + 500] if i >= 0 else html[:2000])
+        for word in ("Pruim", "Nijman", "27. Dezember"):
+            i = html.find(word)
+            print(f"--- HTML um '{word}' ---\n", html[max(0, i - 700):i + 900] if i >= 0 else "(nicht gefunden)")
     out, cur_date, cur_round = [], None, None
     for line in tp.lines:
         dm = DATE_RE.search(line)
