@@ -270,6 +270,8 @@ def build_ics(store, now_local, shown):
         end = start + timedelta(hours=1, minutes=30 if long_match else 0)
         if end + timedelta(hours=1) < now_local:  # gespielte Matches nicht mehr anzeigen
             continue
+        # Nicht in den nächsten Tag ragen lassen: spätestens 23:59 Uhr Schluss
+        end = min(end, start.replace(hour=23, minute=59))
         if name_key(m["player"]) not in shown and name_key(m["opponent"]) not in shown:
             continue  # Spieler gehört nicht mehr zu den angezeigten (z. B. aus den Top 10 gerutscht)
         open_opp = " oder " in m["opponent"]
