@@ -1,11 +1,9 @@
 {
-  "_hinweis": "Spieler, deren Matches in den Kalender kommen. Wer weiter oben steht, steht im Titel vorne (Deutsche vor Top 10). Namen wie im Turnier geschrieben.",
-  "players": [
+  "_hinweis": "immer = diese Spieler sind immer im Kalender (stehen im Titel vorne). top_n = zusätzlich die so vielen bestplatzierten Spieler der Weltrangliste, die noch im Turnier sind.",
+  "immer": [
     "Martin Schindler", "Gabriel Clemens", "Max Hopp", "Niko Springer",
     "Ricardo Pietreczko", "Daniel Klose", "Paul Krohne", "Leon Weber",
-    "Lukas Wenig", "Ricky Evans",
-    "Luke Littler", "Gian van Veen", "Gerwyn Price", "Luke Humphries",
-    "Jonny Clayton", "Michael van Gerwen", "Ross Smith", "James Wade",
-    "Nathan Aspinall", "Stephen Bunting"
-  ]
+    "Lukas Wenig", "Ricky Evans"
+  ],
+  "top_n": 10
 }

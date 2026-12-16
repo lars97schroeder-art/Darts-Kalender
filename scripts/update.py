@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PLAYERS = ROOT / "data" / "players.json"
 MATCHES = ROOT / "data" / "matches.json"
 NAMES = ROOT / "data" / "names.json"
+RANKING = ROOT / "data" / "ranking.json"
 ICS = ROOT / "docs" / "darts.ics"
 FIRST_DAY, LAST_DAY = date(2026, 12, 11), date(2027, 1, 3)
 DARTS1 = "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php"
@@ -114,9 +115,46 @@ def source_darts1(html):
             else:  # schon gespielt (Ergebnis statt Uhrzeit): Zeit aus Position schätzen
                 t = (sess + timedelta(minutes=15 + i * gap)).strftime("%H:%M")
             rnd = rounds[i] or round_from_date(day)
+            score = re.fullmatch(r"(\d+)\s*:\s*(\d+)", mid) if not tm else None
+            loser = None
+            if score and int(score.group(1)) != int(score.group(2)):
+                loser = "b" if int(score.group(1)) > int(score.group(2)) else "a"
             if rnd:
-                out.append({"a": a, "b": b, "round": rnd, "date": d, "time": t, "src": "darts1.de"})
+                out.append({"a": a, "b": b, "round": rnd, "date": d, "time": t, "src": "darts1.de",
+                            "loser": loser})
     return out
+
+
+# ------------------------------------------------------- Weltrangliste
+OOM_URL = "https://www.darts1.de/ranglisten/PDC-Order-of-Merit.php"
+OOM_ROW_RE = re.compile(r"<tr>\s*<td>\s*(\d+)\s*</td>\s*<td>(.*?)</td>", re.S)
+
+
+def load_ranking(offline):
+    """PDC Order of Merit von darts1.de; bei Problemen der zuletzt gespeicherte Stand."""
+    saved = json.loads(RANKING.read_text(encoding="utf-8"))["ranking"] if RANKING.exists() else []
+    if offline:
+        return saved
+    try:
+        rows = sorted((int(n), text(name)) for n, name in OOM_ROW_RE.findall(fetch(OOM_URL)))
+        ranking = [name for _, name in rows if name]
+        if len(ranking) >= 32:
+            if ranking != saved:
+                RANKING.write_text(json.dumps({"ranking": ranking}, ensure_ascii=False, indent=2) + "\n",
+                                   encoding="utf-8")
+            return ranking
+        print(f"WARNUNG: Weltrangliste nur {len(ranking)} Einträge – nehme gespeicherten Stand.")
+    except Exception as e:
+        print(f"Weltrangliste nicht abrufbar: {e}")
+    return saved
+
+
+def top_remaining(ranking, raw, n):
+    """Die n bestplatzierten Spieler, die im WM-Feld stehen und noch nicht verloren haben."""
+    field = {name_key(x) for r in raw for x in (r["a"], r["b"]) if "/" not in x}
+    out = {name_key(r[r["loser"]]) for r in raw if r.get("loser")}
+    top = [p for p in ranking if name_key(p) in field and name_key(p) not in out]
+    return top[:n], out
 
 
 # ------------------------------------------------------------ Zusammenführen
@@ -221,7 +259,7 @@ def full_names(raw, overrides):
     return raw
 
 
-def build_ics(store, now_local):
+def build_ics(store, now_local, shown):
     out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wm-kalender//DE",
            "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
            "X-WR-CALNAME:Darts-WM 2026/27", "X-WR-TIMEZONE:Europe/Zurich",
@@ -232,11 +270,15 @@ def build_ics(store, now_local):
         end = start + timedelta(hours=1, minutes=30 if long_match else 0)
         if end + timedelta(hours=1) < now_local:  # gespielte Matches nicht mehr anzeigen
             continue
-        title = f"{m['player']} - {m['opponent']} ({m['round']})"
+        if name_key(m["player"]) not in shown and name_key(m["opponent"]) not in shown:
+            continue  # Spieler gehört nicht mehr zu den angezeigten (z. B. aus den Top 10 gerutscht)
+        open_opp = " oder " in m["opponent"]
+        title = f"{m['player']} ({m['round']})" if open_opp else f"{m['player']} - {m['opponent']} ({m['round']})"
         tentative = m["round"] != "1. Runde"
         note = "VORLÄUFIG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\n" if tentative else ""
-        desc = (f"PDC World Darts Championship 2026/27, Alexandra Palace London.\n"
-                f"{m['player']} vs. {m['opponent']}\n{note}"
+        desc = ("PDC World Darts Championship 2026/27, Alexandra Palace London.\n"
+                + (f"Gegner noch offen: Sieger aus {m['opponent']}\n" if open_opp
+                   else f"{m['player']} vs. {m['opponent']}\n") + note +
                 f"Zeit in Schweizer Lokalzeit. Quelle: {DARTS1}")
         uid = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-") + "@darts-wm-2027"
         out += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{m['updated']}", f"LAST-MODIFIED:{m['updated']}",
@@ -253,7 +295,8 @@ def build_ics(store, now_local):
 
 # ------------------------------------------------------------------ Start
 def main():
-    players = json.loads(PLAYERS.read_text(encoding="utf-8"))["players"]
+    cfg = json.loads(PLAYERS.read_text(encoding="utf-8"))
+    always, top_n = cfg["immer"], cfg.get("top_n", 10)
     store = json.loads(MATCHES.read_text(encoding="utf-8"))["matches"]
     try:
         html = Path(sys.argv[1]).read_text(encoding="utf-8") if len(sys.argv) > 1 else fetch(DARTS1)
@@ -265,6 +308,13 @@ def main():
     for m in store.values():  # auch schon gespeicherte Kurz-Namen ersetzen
         m["opponent"] = overrides.get(m["opponent"], m["opponent"])
     print(f"darts1.de: {len(raw)} Paarungen erkannt")
+    ranking = load_ranking(offline=len(sys.argv) > 1)
+    top, eliminated = top_remaining(ranking, raw, top_n) if raw else (cfg.get("letzte_top", []), set())
+    if raw and top != cfg.get("letzte_top"):
+        cfg["letzte_top"] = top
+        PLAYERS.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Top {top_n} noch im Turnier: {', '.join(top)}")
+    players = always + [p for p in top if name_key(p) not in {name_key(x) for x in always}]
     found = assign(raw, players)
     print(f"{len(found)} Matches unserer Spieler:")
     for f in found:
@@ -278,7 +328,7 @@ def main():
                            encoding="utf-8")
     ICS.parent.mkdir(exist_ok=True)
     now_local = datetime.now(ZoneInfo("Europe/Zurich")).replace(tzinfo=None)
-    ics = build_ics(store, now_local)
+    ics = build_ics(store, now_local, {name_key(p) for p in players})
     ICS.write_text(ics, encoding="utf-8", newline="")
     print(f"{ics.count('BEGIN:VEVENT')} kommende Termine in {ICS.relative_to(ROOT)} "
           f"({len(store)} insgesamt bekannt)")
