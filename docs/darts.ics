@@ -274,6 +274,27 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:luke-humphries-2-runde@darts-wm-2027
+DTSTAMP:20261216T213950Z
+LAST-MODIFIED:20261216T213950Z
+DTSTART;TZID=Europe/Zurich:20261221T134500
+DTEND;TZID=Europe/Zurich:20261221T144500
+SUMMARY:Luke Humphries (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGegner noch offen: Sieger aus Bradley Brooks oder Paul Krohne\nVORLÄUFI
+ G: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schwei
+ zer Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.p
+ hp
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Humphries (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gian-van-veen-2-runde@darts-wm-2027
 DTSTAMP:20261216T112306Z
 LAST-MODIFIED:20261216T112306Z
