@@ -1,8 +1,8 @@
 name: Kalender aktualisieren
 
 # GitHub startet Zeitpläne oft nur alle paar Stunden. Deshalb läuft jeder Lauf
-# knapp 6 Stunden, aktualisiert dabei alle 15 Minuten und startet sich am Ende
-# selbst neu. Der Zeitplan unten ist nur die Absicherung, falls die Kette abreißt.
+# knapp 6 Stunden, aktualisiert 14–18 Uhr und 21–02 Uhr alle 15 Minuten und
+# startet sich am Ende selbst neu. Der Zeitplan unten ist nur die Absicherung, falls die Kette abreißt.
 on:
   schedule:
     - cron: "17 */3 * * *"
@@ -28,18 +28,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Alle 15 Minuten aktualisieren (ca. 5¾ Stunden)
+      - name: Aktualisieren (14–18 und 21–02 Uhr alle 15 Minuten)
         run: |
           git config user.name "kalender-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           end=$((SECONDS + 20400))
           while true; do
-            git pull -q --rebase origin main || true
-            python scripts/update.py || echo "Fehler im Skript – nächster Versuch in 15 Minuten"
-            git add data docs
-            if ! git diff --cached --quiet; then
-              git commit -q -m "Kalender aktualisiert"
-              git pull -q --rebase origin main && git push -q || echo "Push fehlgeschlagen"
+            h=$(TZ=Europe/Zurich date +%-H)
+            # Nur 14–18 Uhr und 21–02 Uhr (Schweizer Zeit) aktualisieren, sonst nur warten
+            if [ $h -ge 14 -a $h -lt 18 ] || [ $h -ge 21 ] || [ $h -lt 2 ]; then
+              git pull -q --rebase origin main || true
+              python scripts/update.py || echo "Fehler im Skript – nächster Versuch in 15 Minuten"
+              git add data docs
+              if ! git diff --cached --quiet; then
+                git commit -q -m "Kalender aktualisiert"
+                git pull -q --rebase origin main && git push -q || echo "Push fehlgeschlagen"
+              fi
+            else
+              echo "$(TZ=Europe/Zurich date +%H:%M) – außerhalb der Update-Zeiten"
             fi
             [ $SECONDS -ge $end ] && break
             sleep 900
