@@ -1,0 +1,16 @@
+name: Diagnose
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/diagnose.yml"]
+  workflow_dispatch:
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Weltrangliste ansehen
+        run: |
+          curl -sSL -A "Mozilla/5.0" https://www.darts1.de/ranglisten/PDC-Order-of-Merit.php -o oom.html
+          wc -c oom.html
+          grep -n -m3 "Littler" oom.html | cut -c1-600
+          i=$(grep -n -m1 "Littler" oom.html | cut -d: -f1); sed -n "$((i-15)),$((i+25))p" oom.html | cut -c1-300
