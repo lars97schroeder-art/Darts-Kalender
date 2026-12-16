@@ -101,8 +101,11 @@ def source_darts1(html):
         sess = datetime(day.year, day.month, day.day, int(hh), int(mm))
         gap = 180 // (len(rows) - 1) if len(rows) > 1 else 0
         for i, (a, mid, b) in enumerate(rows):
+            a_html, b_html = a, b
             a, b, mid = text(a), text(b), text(mid)
             if not a or not b or PLACEHOLDER_RE.search(a + " " + b):
+                if any(w in a + b for w in ("Wenig", "Veen", "Clayton", "Smith")):
+                    print(f"  [Diagnose {d}] {a_html.strip()!r} | {text(mid)!r} | {b_html.strip()!r}")
                 continue
             tm = MATCH_TIME_RE.search(mid) if "Uhr" in mid else None
             if tm:
