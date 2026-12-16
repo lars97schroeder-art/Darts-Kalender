@@ -1,9 +1,28 @@
 {
   "_hinweis": "immer = diese Spieler sind immer im Kalender (stehen im Titel vorne). top_n = zusätzlich die so vielen bestplatzierten Spieler der Weltrangliste, die noch im Turnier sind.",
   "immer": [
-    "Martin Schindler", "Gabriel Clemens", "Max Hopp", "Niko Springer",
-    "Ricardo Pietreczko", "Daniel Klose", "Paul Krohne", "Leon Weber",
-    "Lukas Wenig", "Ricky Evans"
+    "Martin Schindler",
+    "Gabriel Clemens",
+    "Max Hopp",
+    "Niko Springer",
+    "Ricardo Pietreczko",
+    "Daniel Klose",
+    "Paul Krohne",
+    "Leon Weber",
+    "Lukas Wenig",
+    "Ricky Evans"
   ],
-  "top_n": 10
+  "top_n": 10,
+  "letzte_top": [
+    "Luke Littler",
+    "Gian van Veen",
+    "Gerwyn Price",
+    "Luke Humphries",
+    "Michael van Gerwen",
+    "Ross Smith",
+    "Nathan Aspinall",
+    "Stephen Bunting",
+    "Wessel Nijman",
+    "Martin Schindler"
+  ]
 }
