@@ -295,21 +295,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ross-smith-2-runde@darts-wm-2027
-DTSTAMP:20261216T112306Z
-LAST-MODIFIED:20261216T112306Z
+DTSTAMP:20261216T142408Z
+LAST-MODIFIED:20261216T142408Z
 DTSTART;TZID=Europe/Zurich:20261222T201500
 DTEND;TZID=Europe/Zurich:20261222T211500
-SUMMARY:Ross Smith (2. Runde)
+SUMMARY:Ross Smith - Rob Owen (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Rob Owen oder David Cameron\nVORLÄUFIG: D
- ie Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweizer 
- Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nRoss Smith vs. Rob Owen\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde kan
+ n sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.dar
+ ts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ross Smith (2. Runde)
+DESCRIPTION:Ross Smith - Rob Owen (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
