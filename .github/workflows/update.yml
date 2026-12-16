@@ -1,15 +1,19 @@
 name: Kalender aktualisieren
 
+# GitHub startet Zeitpläne oft nur alle paar Stunden. Deshalb läuft jeder Lauf
+# knapp 6 Stunden, aktualisiert dabei alle 15 Minuten und startet sich am Ende
+# selbst neu. Der Zeitplan unten ist nur die Absicherung, falls die Kette abreißt.
 on:
   schedule:
-    - cron: "17 * * * *"   # jede Stunde (UTC), Minute 17
-  workflow_dispatch:        # Knopf "Run workflow" im Tab Actions
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", "data/players.json", "data/names.json", ".github/workflows/update.yml"]
+    paths: [".github/workflows/update.yml"]
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: kalender
@@ -18,18 +22,30 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Startzeiten holen und Kalender bauen
-        run: python scripts/update.py
-      - name: Änderungen speichern
+      - name: Alle 15 Minuten aktualisieren (ca. 5¾ Stunden)
         run: |
           git config user.name "kalender-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs
-          git diff --cached --quiet && exit 0
-          git commit -m "Kalender aktualisiert"
-          git pull --rebase -q && git push
+          end=$((SECONDS + 20400))
+          while true; do
+            git pull -q --rebase origin main || true
+            python scripts/update.py || echo "Fehler im Skript – nächster Versuch in 15 Minuten"
+            git add data docs
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Kalender aktualisiert"
+              git pull -q --rebase origin main && git push -q || echo "Push fehlgeschlagen"
+            fi
+            [ $SECONDS -ge $end ] && break
+            sleep 900
+          done
+      - name: Nächsten Lauf starten
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY"

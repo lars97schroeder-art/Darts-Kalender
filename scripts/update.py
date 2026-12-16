@@ -74,7 +74,6 @@ EVENT_RE = re.compile(r'<time[^>]*datetime="(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)".*?'
                       r'itemprop="name"[^>]*>(.*?)</span>(.*?)(?=<p class="event"|\Z)', re.S)
 ROW_RE = re.compile(r'<tr id="Spiel\d+">\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>', re.S)
 MATCH_TIME_RE = re.compile(r"\b([01]?\d|2[0-3]):([0-5]\d)\b")
-PLACEHOLDER_RE = re.compile(r"/|sieger|winner|verlierer|\bTBA\b|\bN\.?N\.?\b", re.I)
 
 
 def text(fragment):
@@ -101,11 +100,13 @@ def source_darts1(html):
         sess = datetime(day.year, day.month, day.day, int(hh), int(mm))
         gap = 180 // (len(rows) - 1) if len(rows) > 1 else 0
         for i, (a, mid, b) in enumerate(rows):
-            a_html, b_html = a, b
             a, b, mid = text(a), text(b), text(mid)
-            if not a or not b or PLACEHOLDER_RE.search(a + " " + b):
-                if any(w in a + b for w in ("Wenig", "Veen", "Clayton", "Smith")):
-                    print(f"  [Diagnose {d}] {a_html.strip()!r} | {text(mid)!r} | {b_html.strip()!r}")
+            if not a or not b or re.search(r"sieger|winner|verlierer|\bTBA\b", a + " " + b, re.I):
+                continue
+            # Gegner noch offen: eine Seite steht fest, die andere ist "Bunting / Sakai"
+            # (Sieger eines noch nicht gespielten Matches). Größere Platzhalter überspringen.
+            slashes = sorted((a.count("/"), b.count("/")))
+            if slashes != [0, 0] and slashes != [0, 1]:
                 continue
             tm = MATCH_TIME_RE.search(mid) if "Uhr" in mid else None
             if tm:
@@ -190,9 +191,19 @@ INITIAL_RE = re.compile(r"^((?:[A-ZÄÖÜ]\.\s*)+)(.+)$")
 def full_names(raw, overrides):
     """Abgekürzte Namen ('M.Vandenbogaerde') zu vollen Namen auflösen:
     zuerst names.json, sonst ein eindeutig passender voller Name von derselben Seite."""
-    known = {x for r in raw for x in (r["a"], r["b"]) if not INITIAL_RE.match(x)}
+    known = {x for r in raw for x in (r["a"], r["b"]) if not INITIAL_RE.match(x) and "/" not in x}
+
+    def from_surname(part):
+        """'Bunting' -> 'Stephen Bunting', 'Ra.Smith' -> 'Raymond Smith' (aus Namen derselben Seite)."""
+        part = part.strip()
+        m = re.match(r"^([A-ZÄÖÜ][a-zäöü]?)\.\s*(.+)$", part)
+        first, last = (m.group(1), m.group(2)) if m else ("", part)
+        hits = [k for k in known if (k.endswith(" " + last) or k == last) and k.startswith(first)]
+        return hits[0] if len(hits) == 1 else overrides.get(part, part)
 
     def resolve(name):
+        if "/" in name:  # Gegner noch offen
+            return " oder ".join(from_surname(x) for x in name.split("/"))
         if name in overrides:
             return overrides[name]
         m = INITIAL_RE.match(name)
