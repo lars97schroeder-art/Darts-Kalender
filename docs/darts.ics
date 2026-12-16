@@ -274,6 +274,66 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:gian-van-veen-2-runde@darts-wm-2027
+DTSTAMP:20261216T112306Z
+LAST-MODIFIED:20261216T112306Z
+DTSTART;TZID=Europe/Zurich:20261222T134500
+DTEND;TZID=Europe/Zurich:20261222T144500
+SUMMARY:Gian van Veen - Peter Wright oder Henry Coates (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGian van Veen vs. Peter Wright oder Henry Coates\nVORLÄUFIG: Die Reihen
+ folge ab der 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit
+ . Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gian van Veen - Peter Wright oder Henry Coates (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ross-smith-2-runde@darts-wm-2027
+DTSTAMP:20261216T112306Z
+LAST-MODIFIED:20261216T112306Z
+DTSTART;TZID=Europe/Zurich:20261222T201500
+DTEND;TZID=Europe/Zurich:20261222T211500
+SUMMARY:Ross Smith - Rob Owen oder David Cameron (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRoss Smith vs. Rob Owen oder David Cameron\nVORLÄUFIG: Die Reihenfolge 
+ ab der 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quel
+ le: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ross Smith - Rob Owen oder David Cameron (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lukas-wenig-2-runde@darts-wm-2027
+DTSTAMP:20261216T112306Z
+LAST-MODIFIED:20261216T112306Z
+DTSTART;TZID=Europe/Zurich:20261222T221500
+DTEND;TZID=Europe/Zurich:20261222T231500
+SUMMARY:Lukas Wenig - Stephen Bunting oder Motomu Sakai (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLukas Wenig vs. Stephen Bunting oder Motomu Sakai\nVORLÄUFIG: Die Reihe
+ nfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzei
+ t. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lukas Wenig - Stephen Bunting oder Motomu Sakai (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:max-hopp-2-runde@darts-wm-2027
 DTSTAMP:20261213T120000Z
 LAST-MODIFIED:20261213T120000Z
