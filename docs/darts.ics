@@ -199,6 +199,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ricky-evans-2-runde@darts-wm-2027
+DTSTAMP:20261217T231159Z
+LAST-MODIFIED:20261217T231159Z
+DTSTART;TZID=Europe/Zurich:20261221T164500
+DTEND;TZID=Europe/Zurich:20261221T174500
+SUMMARY:Ricky Evans - Jermaine Wattimena (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRicky Evans vs. Jermaine Wattimena\nVORLÄUFIG: Die Reihenfolge ab der 2
+ . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
+ s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ricky Evans - Jermaine Wattimena (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gian-van-veen-2-runde@darts-wm-2027
 DTSTAMP:20261216T112306Z
 LAST-MODIFIED:20261216T112306Z
