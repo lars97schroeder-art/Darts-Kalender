@@ -25,25 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:paul-krohne-1-runde@darts-wm-2027
-DTSTAMP:20261213T120000Z
-LAST-MODIFIED:20261213T120000Z
-DTSTART;TZID=Europe/Zurich:20261217T201500
-DTEND;TZID=Europe/Zurich:20261217T211500
-SUMMARY:Paul Krohne - Bradley Brooks (1. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nPaul Krohne vs. Bradley Brooks\nZeit in Schweizer Lokalzeit. Quelle: htt
- ps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Paul Krohne - Bradley Brooks (1. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gerwyn-price-1-runde@darts-wm-2027
 DTSTAMP:20261213T130302Z
 LAST-MODIFIED:20261213T130302Z
