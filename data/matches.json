@@ -241,6 +241,24 @@
       "time": "14:45",
       "src": "darts1.de",
       "updated": "20261216T225502Z"
+    },
+    "Ryan Searle|1. Runde": {
+      "player": "Ryan Searle",
+      "opponent": "Tom Sykes",
+      "round": "1. Runde",
+      "date": "2026-12-15",
+      "time": "16:45",
+      "src": "darts1.de",
+      "updated": "20261217T222655Z"
+    },
+    "Ryan Searle|2. Runde": {
+      "player": "Ryan Searle",
+      "opponent": "Mickey Mansell oder Cam Crabtree",
+      "round": "2. Runde",
+      "date": "2026-12-23",
+      "time": "15:45",
+      "src": "darts1.de",
+      "updated": "20261217T222655Z"
     }
   }
 }
