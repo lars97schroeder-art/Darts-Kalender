@@ -261,22 +261,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:niko-springer-2-runde@darts-wm-2027
-DTSTAMP:20261216T225502Z
-LAST-MODIFIED:20261216T225502Z
+DTSTAMP:20261218T142812Z
+LAST-MODIFIED:20261218T142812Z
 DTSTART;TZID=Europe/Zurich:20261223T144500
 DTEND;TZID=Europe/Zurich:20261223T154500
-SUMMARY:Niko Springer (2. Runde)
+SUMMARY:Niko Springer - Ryuta Arihara (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Brendan Dolan oder Ryuta Arihara\nVORLÄUF
- IG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schwe
- izer Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.
- php
+ \nNiko Springer vs. Ryuta Arihara\nVORLÄUFIG: Die Reihenfolge ab der 2. R
+ unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Niko Springer (2. Runde)
+DESCRIPTION:Niko Springer - Ryuta Arihara (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
