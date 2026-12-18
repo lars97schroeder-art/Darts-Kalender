@@ -222,21 +222,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gian-van-veen-2-runde@darts-wm-2027
-DTSTAMP:20261218T145816Z
-LAST-MODIFIED:20261218T145816Z
+DTSTAMP:20261218T162850Z
+LAST-MODIFIED:20261218T162850Z
 DTSTART;TZID=Europe/Zurich:20261222T221500
 DTEND;TZID=Europe/Zurich:20261222T231500
-SUMMARY:Gian van Veen (2. Runde)
+SUMMARY:Gian van Veen - Henry Coates (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Peter Wright oder Henry Coates\nVORLÄUFIG
- : Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweiz
- er Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nGian van Veen vs. Henry Coates\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
+ nde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://
+ www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gian van Veen (2. Runde)
+DESCRIPTION:Gian van Veen - Henry Coates (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
