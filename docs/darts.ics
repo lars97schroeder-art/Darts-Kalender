@@ -120,31 +120,11 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:luke-littler-2-runde@darts-wm-2027
-DTSTAMP:20261213T130302Z
-LAST-MODIFIED:20261213T130302Z
-DTSTART;TZID=Europe/Zurich:20261220T134500
-DTEND;TZID=Europe/Zurich:20261220T144500
-SUMMARY:Luke Littler - Adam Sevada (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Littler vs. Adam Sevada\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
- e kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://ww
- w.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Luke Littler - Adam Sevada (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gabriel-clemens-2-runde@darts-wm-2027
-DTSTAMP:20261213T120000Z
-LAST-MODIFIED:20261213T120000Z
-DTSTART;TZID=Europe/Zurich:20261220T201500
-DTEND;TZID=Europe/Zurich:20261220T211500
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261220T211500
+DTEND;TZID=Europe/Zurich:20261220T221500
 SUMMARY:Gabriel Clemens - Beau Greaves (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nGabriel Clemens vs. Beau Greaves\nVORLÄUFIG: Die Reihenfolge ab der 2. 
@@ -160,31 +140,31 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:luke-humphries-2-runde@darts-wm-2027
-DTSTAMP:20261217T202631Z
-LAST-MODIFIED:20261217T202631Z
-DTSTART;TZID=Europe/Zurich:20261221T134500
-DTEND;TZID=Europe/Zurich:20261221T144500
-SUMMARY:Luke Humphries - Bradley Brooks (2. Runde)
+UID:luke-littler-2-runde@darts-wm-2027
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261220T221500
+DTEND;TZID=Europe/Zurich:20261220T231500
+SUMMARY:Luke Littler - Adam Sevada (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Humphries vs. Bradley Brooks\nVORLÄUFIG: Die Reihenfolge ab der 2.
-  Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https
- ://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nLuke Littler vs. Adam Sevada\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
+ e kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://ww
+ w.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Luke Humphries - Bradley Brooks (2. Runde)
+DESCRIPTION:Luke Littler - Adam Sevada (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ricky-evans-2-runde@darts-wm-2027
-DTSTAMP:20261217T231159Z
-LAST-MODIFIED:20261217T231159Z
-DTSTART;TZID=Europe/Zurich:20261221T164500
-DTEND;TZID=Europe/Zurich:20261221T174500
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261220T231500
+DTEND;TZID=Europe/Zurich:20261220T235900
 SUMMARY:Ricky Evans - Jermaine Wattimena (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nRicky Evans vs. Jermaine Wattimena\nVORLÄUFIG: Die Reihenfolge ab der 2
@@ -200,22 +180,42 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gian-van-veen-2-runde@darts-wm-2027
-DTSTAMP:20261216T112306Z
-LAST-MODIFIED:20261216T112306Z
-DTSTART;TZID=Europe/Zurich:20261222T134500
-DTEND;TZID=Europe/Zurich:20261222T144500
-SUMMARY:Gian van Veen (2. Runde)
+UID:luke-humphries-2-runde@darts-wm-2027
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261221T154500
+DTEND;TZID=Europe/Zurich:20261221T164500
+SUMMARY:Luke Humphries - Bradley Brooks (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Peter Wright oder Henry Coates\nVORLÄUFIG
- : Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweiz
- er Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nLuke Humphries vs. Bradley Brooks\nVORLÄUFIG: Die Reihenfolge ab der 2.
+  Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https
+ ://www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gian van Veen (2. Runde)
+DESCRIPTION:Luke Humphries - Bradley Brooks (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lukas-wenig-2-runde@darts-wm-2027
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261222T144500
+DTEND;TZID=Europe/Zurich:20261222T154500
+SUMMARY:Lukas Wenig - Stephen Bunting (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLukas Wenig vs. Stephen Bunting\nVORLÄUFIG: Die Reihenfolge ab der 2. R
+ unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lukas Wenig - Stephen Bunting (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -240,51 +240,51 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lukas-wenig-2-runde@darts-wm-2027
-DTSTAMP:20261217T164120Z
-LAST-MODIFIED:20261217T164120Z
+UID:gian-van-veen-2-runde@darts-wm-2027
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
 DTSTART;TZID=Europe/Zurich:20261222T221500
 DTEND;TZID=Europe/Zurich:20261222T231500
-SUMMARY:Lukas Wenig - Stephen Bunting (2. Runde)
+SUMMARY:Gian van Veen (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLukas Wenig vs. Stephen Bunting\nVORLÄUFIG: Die Reihenfolge ab der 2. R
- unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
- /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nGegner noch offen: Sieger aus Peter Wright oder Henry Coates\nVORLÄUFIG
+ : Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweiz
+ er Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lukas Wenig - Stephen Bunting (2. Runde)
+DESCRIPTION:Gian van Veen (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:niko-springer-2-runde@darts-wm-2027
-DTSTAMP:20261218T142812Z
-LAST-MODIFIED:20261218T142812Z
-DTSTART;TZID=Europe/Zurich:20261223T144500
-DTEND;TZID=Europe/Zurich:20261223T154500
-SUMMARY:Niko Springer - Ryuta Arihara (2. Runde)
+UID:max-hopp-2-runde@darts-wm-2027
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261223T201500
+DTEND;TZID=Europe/Zurich:20261223T211500
+SUMMARY:Max Hopp - Wessel Nijman (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nNiko Springer vs. Ryuta Arihara\nVORLÄUFIG: Die Reihenfolge ab der 2. R
- unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
- /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nMax Hopp vs. Wessel Nijman\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
+ darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Niko Springer - Ryuta Arihara (2. Runde)
+DESCRIPTION:Max Hopp - Wessel Nijman (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-searle-2-runde@darts-wm-2027
-DTSTAMP:20261217T222655Z
-LAST-MODIFIED:20261217T222655Z
-DTSTART;TZID=Europe/Zurich:20261223T154500
-DTEND;TZID=Europe/Zurich:20261223T164500
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261223T211500
+DTEND;TZID=Europe/Zurich:20261223T221500
 SUMMARY:Ryan Searle (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nGegner noch offen: Sieger aus Mickey Mansell oder Cam Crabtree\nVORLÄUF
@@ -301,22 +301,22 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:max-hopp-2-runde@darts-wm-2027
-DTSTAMP:20261213T120000Z
-LAST-MODIFIED:20261213T120000Z
-DTSTART;TZID=Europe/Zurich:20261223T221500
-DTEND;TZID=Europe/Zurich:20261223T231500
-SUMMARY:Max Hopp - Wessel Nijman (2. Runde)
+UID:niko-springer-2-runde@darts-wm-2027
+DTSTAMP:20261218T145816Z
+LAST-MODIFIED:20261218T145816Z
+DTSTART;TZID=Europe/Zurich:20261223T231500
+DTEND;TZID=Europe/Zurich:20261223T235900
+SUMMARY:Niko Springer - Ryuta Arihara (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nMax Hopp vs. Wessel Nijman\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
- kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
- darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nNiko Springer vs. Ryuta Arihara\nVORLÄUFIG: Die Reihenfolge ab der 2. R
+ unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Max Hopp - Wessel Nijman (2. Runde)
+DESCRIPTION:Niko Springer - Ryuta Arihara (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
