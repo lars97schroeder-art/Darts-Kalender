@@ -25,25 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:martin-schindler-1-runde@darts-wm-2027
-DTSTAMP:20261213T130302Z
-LAST-MODIFIED:20261213T130302Z
-DTSTART;TZID=Europe/Zurich:20261218T164500
-DTEND;TZID=Europe/Zurich:20261218T174500
-SUMMARY:Martin Schindler - Mario Vandenbogaerde (1. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nMartin Schindler vs. Mario Vandenbogaerde\nZeit in Schweizer Lokalzeit. 
- Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Martin Schindler - Mario Vandenbogaerde (1. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:michael-van-gerwen-1-runde@darts-wm-2027
 DTSTAMP:20261213T130302Z
 LAST-MODIFIED:20261213T130302Z
@@ -181,6 +162,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:martin-schindler-2-runde@darts-wm-2027
+DTSTAMP:20261218T201356Z
+LAST-MODIFIED:20261218T201356Z
+DTSTART;TZID=Europe/Zurich:20261221T221500
+DTEND;TZID=Europe/Zurich:20261221T231500
+SUMMARY:Martin Schindler - Karel Sedlacek (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nMartin Schindler vs. Karel Sedlacek\nVORLÄUFIG: Die Reihenfolge ab der 
+ 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: htt
+ ps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Martin Schindler - Karel Sedlacek (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lukas-wenig-2-runde@darts-wm-2027
 DTSTAMP:20261218T145816Z
 LAST-MODIFIED:20261218T145816Z
@@ -262,22 +263,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-searle-2-runde@darts-wm-2027
-DTSTAMP:20261218T145816Z
-LAST-MODIFIED:20261218T145816Z
+DTSTAMP:20261218T201356Z
+LAST-MODIFIED:20261218T201356Z
 DTSTART;TZID=Europe/Zurich:20261223T211500
 DTEND;TZID=Europe/Zurich:20261223T221500
-SUMMARY:Ryan Searle (2. Runde)
+SUMMARY:Ryan Searle - Cam Crabtree (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Mickey Mansell oder Cam Crabtree\nVORLÄUF
- IG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schwe
- izer Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.
- php
+ \nRyan Searle vs. Cam Crabtree\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
+ e kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://ww
+ w.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ryan Searle (2. Runde)
+DESCRIPTION:Ryan Searle - Cam Crabtree (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
