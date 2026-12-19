@@ -123,6 +123,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ricardo-pietreczko-2-runde@darts-wm-2027
+DTSTAMP:20261219T213132Z
+LAST-MODIFIED:20261219T213132Z
+DTSTART;TZID=Europe/Zurich:20261221T134500
+DTEND;TZID=Europe/Zurich:20261221T144500
+SUMMARY:Ricardo Pietreczko - Rob Cross (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRicardo Pietreczko vs. Rob Cross\nVORLÄUFIG: Die Reihenfolge ab der 2. 
+ Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:
+ //www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ricardo Pietreczko - Rob Cross (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:luke-humphries-2-runde@darts-wm-2027
 DTSTAMP:20261218T145816Z
 LAST-MODIFIED:20261218T145816Z
