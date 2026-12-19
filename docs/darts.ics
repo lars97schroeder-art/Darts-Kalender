@@ -144,6 +144,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nathan-aspinall-2-runde@darts-wm-2027
+DTSTAMP:20261219T223140Z
+LAST-MODIFIED:20261219T223140Z
+DTSTART;TZID=Europe/Zurich:20261221T201500
+DTEND;TZID=Europe/Zurich:20261221T211500
+SUMMARY:Nathan Aspinall - Callan Rydz (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nNathan Aspinall vs. Callan Rydz\nVORLÄUFIG: Die Reihenfolge ab der 2. R
+ unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nathan Aspinall - Callan Rydz (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:martin-schindler-2-runde@darts-wm-2027
 DTSTAMP:20261218T201356Z
 LAST-MODIFIED:20261218T201356Z
