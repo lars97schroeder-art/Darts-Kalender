@@ -25,25 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nathan-aspinall-1-runde@darts-wm-2027
-DTSTAMP:20261213T130302Z
-LAST-MODIFIED:20261213T130302Z
-DTSTART;TZID=Europe/Zurich:20261219T221500
-DTEND;TZID=Europe/Zurich:20261219T231500
-SUMMARY:Nathan Aspinall - Jimmy van Schie (1. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nNathan Aspinall vs. Jimmy van Schie\nZeit in Schweizer Lokalzeit. Quelle
- : https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nathan Aspinall - Jimmy van Schie (1. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gabriel-clemens-2-runde@darts-wm-2027
 DTSTAMP:20261218T145816Z
 LAST-MODIFIED:20261218T145816Z
