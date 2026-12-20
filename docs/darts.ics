@@ -304,4 +304,24 @@ DESCRIPTION:Michael van Gerwen - Keane Barry (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:luke-littler-3-runde@darts-wm-2027
+DTSTAMP:20261220T220344Z
+LAST-MODIFIED:20261220T220344Z
+DTSTART;TZID=Europe/Zurich:20261227T134500
+DTEND;TZID=Europe/Zurich:20261227T151500
+SUMMARY:Luke Littler - Scott Williams (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Littler vs. Scott Williams\nVORLÄUFIG: Die Reihenfolge ab der 2. R
+ unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Littler - Scott Williams (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -306,6 +306,15 @@
       "time": "23:15",
       "src": "darts1.de",
       "updated": "20261219T234650Z"
+    },
+    "Luke Littler|3. Runde": {
+      "player": "Luke Littler",
+      "opponent": "Scott Williams",
+      "round": "3. Runde",
+      "date": "2026-12-27",
+      "time": "13:45",
+      "src": "darts1.de",
+      "updated": "20261220T220344Z"
     }
   }
 }
