@@ -166,10 +166,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lukas-wenig-2-runde@darts-wm-2027
-DTSTAMP:20261218T145816Z
-LAST-MODIFIED:20261218T145816Z
-DTSTART;TZID=Europe/Zurich:20261222T144500
-DTEND;TZID=Europe/Zurich:20261222T154500
+DTSTAMP:20261220T000153Z
+LAST-MODIFIED:20261220T000153Z
+DTSTART;TZID=Europe/Zurich:20261222T164500
+DTEND;TZID=Europe/Zurich:20261222T174500
 SUMMARY:Lukas Wenig - Stephen Bunting (2. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nLukas Wenig vs. Stephen Bunting\nVORLÄUFIG: Die Reihenfolge ab der 2. R
@@ -181,26 +181,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lukas Wenig - Stephen Bunting (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ross-smith-2-runde@darts-wm-2027
-DTSTAMP:20261216T142408Z
-LAST-MODIFIED:20261216T142408Z
-DTSTART;TZID=Europe/Zurich:20261222T201500
-DTEND;TZID=Europe/Zurich:20261222T211500
-SUMMARY:Ross Smith - Rob Owen (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nRoss Smith vs. Rob Owen\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde kan
- n sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.dar
- ts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ross Smith - Rob Owen (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -221,6 +201,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Gian van Veen - Henry Coates (2. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ross-smith-2-runde@darts-wm-2027
+DTSTAMP:20261220T000153Z
+LAST-MODIFIED:20261220T000153Z
+DTSTART;TZID=Europe/Zurich:20261222T231500
+DTEND;TZID=Europe/Zurich:20261222T235900
+SUMMARY:Ross Smith - Rob Owen (2. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRoss Smith vs. Rob Owen\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde kan
+ n sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.dar
+ ts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ross Smith - Rob Owen (2. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
