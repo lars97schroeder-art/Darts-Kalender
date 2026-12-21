@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ricardo-pietreczko-2-runde@darts-wm-2027
-DTSTAMP:20261219T234650Z
-LAST-MODIFIED:20261219T234650Z
-DTSTART;TZID=Europe/Zurich:20261221T164500
-DTEND;TZID=Europe/Zurich:20261221T174500
-SUMMARY:Ricardo Pietreczko - Rob Cross (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nRicardo Pietreczko vs. Rob Cross\nVORLÄUFIG: Die Reihenfolge ab der 2. 
- Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:
- //www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ricardo Pietreczko - Rob Cross (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:martin-schindler-2-runde@darts-wm-2027
 DTSTAMP:20261219T234650Z
 LAST-MODIFIED:20261219T234650Z
@@ -261,6 +241,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Luke Littler - Scott Williams (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:martin-schindler-3-runde@darts-wm-2027
+DTSTAMP:20261221T200539Z
+LAST-MODIFIED:20261221T200539Z
+DTSTART;TZID=Europe/Zurich:20261228T151500
+DTEND;TZID=Europe/Zurich:20261228T164500
+SUMMARY:Martin Schindler - Krzysztof Ratajski (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nMartin Schindler vs. Krzysztof Ratajski\nVORLÄUFIG: Die Reihenfolge ab 
+ der 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle:
+  https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Martin Schindler - Krzysztof Ratajski (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
