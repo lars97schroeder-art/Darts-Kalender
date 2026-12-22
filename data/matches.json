@@ -396,6 +396,15 @@
       "time": "16:45",
       "src": "darts1.de",
       "updated": "20261222T215250Z"
+    },
+    "Ross Smith|3. Runde": {
+      "player": "Ross Smith",
+      "opponent": "Niels Zonneveld",
+      "round": "3. Runde",
+      "date": "2026-12-28",
+      "time": "21:45",
+      "src": "darts1.de",
+      "updated": "20261222T230800Z"
     }
   }
 }

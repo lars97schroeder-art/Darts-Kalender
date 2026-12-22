@@ -245,6 +245,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ross-smith-3-runde@darts-wm-2027
+DTSTAMP:20261222T230800Z
+LAST-MODIFIED:20261222T230800Z
+DTSTART;TZID=Europe/Zurich:20261228T214500
+DTEND;TZID=Europe/Zurich:20261228T231500
+SUMMARY:Ross Smith - Niels Zonneveld (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRoss Smith vs. Niels Zonneveld\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
+ nde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://
+ www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ross Smith - Niels Zonneveld (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:stephen-bunting-3-runde@darts-wm-2027
 DTSTAMP:20261222T200737Z
 LAST-MODIFIED:20261222T200737Z
