@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:danny-noppert-2-runde@darts-wm-2027
-DTSTAMP:20261221T230556Z
-LAST-MODIFIED:20261221T230556Z
-DTSTART;TZID=Europe/Zurich:20261222T154500
-DTEND;TZID=Europe/Zurich:20261222T164500
-SUMMARY:Danny Noppert - Justin Hood (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nDanny Noppert vs. Justin Hood\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
- de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
- ww.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Danny Noppert - Justin Hood (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:lukas-wenig-2-runde@darts-wm-2027
 DTSTAMP:20261220T000153Z
 LAST-MODIFIED:20261220T000153Z
@@ -201,6 +181,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Luke Littler - Scott Williams (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kevin-doets-3-runde@darts-wm-2027
+DTSTAMP:20261222T163718Z
+LAST-MODIFIED:20261222T163718Z
+DTSTART;TZID=Europe/Zurich:20261227T151500
+DTEND;TZID=Europe/Zurich:20261227T164500
+SUMMARY:Kevin Doets - Cor Dekker (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nKevin Doets vs. Cor Dekker\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
+ darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kevin Doets - Cor Dekker (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
