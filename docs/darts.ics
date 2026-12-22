@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lukas-wenig-2-runde@darts-wm-2027
-DTSTAMP:20261220T000153Z
-LAST-MODIFIED:20261220T000153Z
-DTSTART;TZID=Europe/Zurich:20261222T164500
-DTEND;TZID=Europe/Zurich:20261222T174500
-SUMMARY:Lukas Wenig - Stephen Bunting (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLukas Wenig vs. Stephen Bunting\nVORLÄUFIG: Die Reihenfolge ab der 2. R
- unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
- /www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lukas Wenig - Stephen Bunting (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gian-van-veen-2-runde@darts-wm-2027
 DTSTAMP:20261218T162850Z
 LAST-MODIFIED:20261218T162850Z
@@ -241,6 +221,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Martin Schindler - Krzysztof Ratajski (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stephen-bunting-3-runde@darts-wm-2027
+DTSTAMP:20261222T200737Z
+LAST-MODIFIED:20261222T200737Z
+DTSTART;TZID=Europe/Zurich:20261228T231500
+DTEND;TZID=Europe/Zurich:20261228T235900
+SUMMARY:Stephen Bunting - Raymond van Barneveld (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nStephen Bunting vs. Raymond van Barneveld\nVORLÄUFIG: Die Reihenfolge a
+ b der 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quell
+ e: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stephen Bunting - Raymond van Barneveld (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
