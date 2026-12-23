@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:max-hopp-2-runde@darts-wm-2027
-DTSTAMP:20261218T145816Z
-LAST-MODIFIED:20261218T145816Z
-DTSTART;TZID=Europe/Zurich:20261223T201500
-DTEND;TZID=Europe/Zurich:20261223T211500
-SUMMARY:Max Hopp - Wessel Nijman (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nMax Hopp vs. Wessel Nijman\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
- kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
- darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Max Hopp - Wessel Nijman (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:michael-van-gerwen-2-runde@darts-wm-2027
 DTSTAMP:20261220T130241Z
 LAST-MODIFIED:20261220T130241Z
