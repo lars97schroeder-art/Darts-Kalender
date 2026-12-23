@@ -226,21 +226,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:niko-springer-3-runde@darts-wm-2027
-DTSTAMP:20261223T133907Z
-LAST-MODIFIED:20261223T133907Z
+DTSTAMP:20261223T155425Z
+LAST-MODIFIED:20261223T155425Z
 DTSTART;TZID=Europe/Zurich:20261229T134500
 DTEND;TZID=Europe/Zurich:20261229T151500
-SUMMARY:Niko Springer (3. Runde)
+SUMMARY:Niko Springer - Alan Soutar (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Raymond Smith oder Alan Soutar\nVORLÄUFIG
- : Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweiz
- er Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nNiko Springer vs. Alan Soutar\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
+ de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
+ ww.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Niko Springer (3. Runde)
+DESCRIPTION:Niko Springer - Alan Soutar (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
