@@ -25,14 +25,14 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:michael-van-gerwen-2-runde@darts-wm-2027
-DTSTAMP:20261220T130241Z
-LAST-MODIFIED:20261220T130241Z
-DTSTART;TZID=Europe/Zurich:20261223T221500
-DTEND;TZID=Europe/Zurich:20261223T231500
-SUMMARY:Michael van Gerwen - Keane Barry (2. Runde)
+UID:jermaine-wattimena-3-runde@darts-wm-2027
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261227T134500
+DTEND;TZID=Europe/Zurich:20261227T151500
+SUMMARY:Jermaine Wattimena - Adam Gawlas (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nMichael van Gerwen vs. Keane Barry\nVORLÄUFIG: Die Reihenfolge ab der 2
+ \nJermaine Wattimena vs. Adam Gawlas\nVORLÄUFIG: Die Reihenfolge ab der 2
  . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
  s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
@@ -40,27 +40,7 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Michael van Gerwen - Keane Barry (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:luke-littler-3-runde@darts-wm-2027
-DTSTAMP:20261220T220344Z
-LAST-MODIFIED:20261220T220344Z
-DTSTART;TZID=Europe/Zurich:20261227T134500
-DTEND;TZID=Europe/Zurich:20261227T151500
-SUMMARY:Luke Littler - Scott Williams (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Littler vs. Scott Williams\nVORLÄUFIG: Die Reihenfolge ab der 2. R
- unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
- /www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Luke Littler - Scott Williams (3. Runde)
+DESCRIPTION:Jermaine Wattimena - Adam Gawlas (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -85,31 +65,11 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jermaine-wattimena-3-runde@darts-wm-2027
-DTSTAMP:20261223T231041Z
-LAST-MODIFIED:20261223T231041Z
-DTSTART;TZID=Europe/Zurich:20261227T164500
-DTEND;TZID=Europe/Zurich:20261227T181500
-SUMMARY:Jermaine Wattimena - Adam Gawlas (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nJermaine Wattimena vs. Adam Gawlas\nVORLÄUFIG: Die Reihenfolge ab der 2
- . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
- s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jermaine Wattimena - Adam Gawlas (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:martin-schindler-3-runde@darts-wm-2027
-DTSTAMP:20261223T231041Z
-LAST-MODIFIED:20261223T231041Z
-DTSTART;TZID=Europe/Zurich:20261227T231500
-DTEND;TZID=Europe/Zurich:20261227T235900
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261227T201500
+DTEND;TZID=Europe/Zurich:20261227T214500
 SUMMARY:Martin Schindler - Krzysztof Ratajski (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nMartin Schindler vs. Krzysztof Ratajski\nVORLÄUFIG: Die Reihenfolge ab 
@@ -121,6 +81,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Martin Schindler - Krzysztof Ratajski (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luke-littler-3-runde@darts-wm-2027
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261227T231500
+DTEND;TZID=Europe/Zurich:20261227T235900
+SUMMARY:Luke Littler - Scott Williams (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Littler vs. Scott Williams\nVORLÄUFIG: Die Reihenfolge ab der 2. R
+ unde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https:/
+ /www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Littler - Scott Williams (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -145,11 +125,31 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:gary-anderson-3-runde@darts-wm-2027
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261228T164500
+DTEND;TZID=Europe/Zurich:20261228T181500
+SUMMARY:Gary Anderson - Justin Hood (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGary Anderson vs. Justin Hood\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
+ de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
+ ww.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gary Anderson - Justin Hood (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ross-smith-3-runde@darts-wm-2027
-DTSTAMP:20261223T231041Z
-LAST-MODIFIED:20261223T231041Z
-DTSTART;TZID=Europe/Zurich:20261228T151500
-DTEND;TZID=Europe/Zurich:20261228T164500
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261228T201500
+DTEND;TZID=Europe/Zurich:20261228T214500
 SUMMARY:Ross Smith - Niels Zonneveld (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nRoss Smith vs. Niels Zonneveld\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
@@ -166,10 +166,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:luke-humphries-3-runde@darts-wm-2027
-DTSTAMP:20261223T231041Z
-LAST-MODIFIED:20261223T231041Z
-DTSTART;TZID=Europe/Zurich:20261228T164500
-DTEND;TZID=Europe/Zurich:20261228T181500
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261228T214500
+DTEND;TZID=Europe/Zurich:20261228T231500
 SUMMARY:Luke Humphries - Ritchie Edhouse (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nLuke Humphries vs. Ritchie Edhouse\nVORLÄUFIG: Die Reihenfolge ab der 2
@@ -186,10 +186,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gian-van-veen-3-runde@darts-wm-2027
-DTSTAMP:20261223T231041Z
-LAST-MODIFIED:20261223T231041Z
-DTSTART;TZID=Europe/Zurich:20261228T201500
-DTEND;TZID=Europe/Zurich:20261228T214500
+DTSTAMP:20261223T232550Z
+LAST-MODIFIED:20261223T232550Z
+DTSTART;TZID=Europe/Zurich:20261228T231500
+DTEND;TZID=Europe/Zurich:20261228T235900
 SUMMARY:Gian van Veen - Daryl Gurney (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nGian van Veen vs. Daryl Gurney\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
@@ -201,26 +201,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Gian van Veen - Daryl Gurney (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gary-anderson-3-runde@darts-wm-2027
-DTSTAMP:20261223T231041Z
-LAST-MODIFIED:20261223T231041Z
-DTSTART;TZID=Europe/Zurich:20261228T214500
-DTEND;TZID=Europe/Zurich:20261228T231500
-SUMMARY:Gary Anderson - Justin Hood (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGary Anderson vs. Justin Hood\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
- de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
- ww.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gary Anderson - Justin Hood (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
