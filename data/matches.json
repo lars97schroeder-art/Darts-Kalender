@@ -450,6 +450,24 @@
       "time": "20:15",
       "src": "darts1.de",
       "updated": "20261223T200951Z"
+    },
+    "Jermaine Wattimena|1. Runde": {
+      "player": "Jermaine Wattimena",
+      "opponent": "Jesus Salate",
+      "round": "1. Runde",
+      "date": "2026-12-17",
+      "time": "21:15",
+      "src": "darts1.de",
+      "updated": "20261223T205458Z"
+    },
+    "Jermaine Wattimena|3. Runde": {
+      "player": "Jermaine Wattimena",
+      "opponent": "Adam Gawlas",
+      "round": "3. Runde",
+      "date": "2026-12-27",
+      "time": "23:15",
+      "src": "darts1.de",
+      "updated": "20261223T205458Z"
     }
   }
 }

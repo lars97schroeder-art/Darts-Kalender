@@ -45,26 +45,6 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ryan-searle-2-runde@darts-wm-2027
-DTSTAMP:20261218T201356Z
-LAST-MODIFIED:20261218T201356Z
-DTSTART;TZID=Europe/Zurich:20261223T211500
-DTEND;TZID=Europe/Zurich:20261223T221500
-SUMMARY:Ryan Searle - Cam Crabtree (2. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nRyan Searle vs. Cam Crabtree\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
- e kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://ww
- w.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ryan Searle - Cam Crabtree (2. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:michael-van-gerwen-2-runde@darts-wm-2027
 DTSTAMP:20261220T130241Z
 LAST-MODIFIED:20261220T130241Z
@@ -141,6 +121,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Luke Humphries - Ritchie Edhouse (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jermaine-wattimena-3-runde@darts-wm-2027
+DTSTAMP:20261223T205458Z
+LAST-MODIFIED:20261223T205458Z
+DTSTART;TZID=Europe/Zurich:20261227T231500
+DTEND;TZID=Europe/Zurich:20261227T235900
+SUMMARY:Jermaine Wattimena - Adam Gawlas (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nJermaine Wattimena vs. Adam Gawlas\nVORLÄUFIG: Die Reihenfolge ab der 2
+ . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
+ s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jermaine Wattimena - Adam Gawlas (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
