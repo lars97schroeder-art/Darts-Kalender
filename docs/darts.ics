@@ -185,6 +185,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:gary-anderson-3-runde@darts-wm-2027
+DTSTAMP:20261223T200951Z
+LAST-MODIFIED:20261223T200951Z
+DTSTART;TZID=Europe/Zurich:20261228T201500
+DTEND;TZID=Europe/Zurich:20261228T214500
+SUMMARY:Gary Anderson - Justin Hood (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGary Anderson vs. Justin Hood\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
+ de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
+ ww.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gary Anderson - Justin Hood (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ross-smith-3-runde@darts-wm-2027
 DTSTAMP:20261222T230800Z
 LAST-MODIFIED:20261222T230800Z
@@ -241,6 +261,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Niko Springer - Alan Soutar (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-hopp-3-runde@darts-wm-2027
+DTSTAMP:20261223T200951Z
+LAST-MODIFIED:20261223T200951Z
+DTSTART;TZID=Europe/Zurich:20261229T201500
+DTEND;TZID=Europe/Zurich:20261229T214500
+SUMMARY:Max Hopp (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGegner noch offen: Sieger aus Damon Heta oder Dave Chisnall\nVORLÄUFIG:
+  Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweize
+ r Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Max Hopp (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
