@@ -85,31 +85,11 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:luke-humphries-3-runde@darts-wm-2027
-DTSTAMP:20261221T220550Z
-LAST-MODIFIED:20261221T220550Z
-DTSTART;TZID=Europe/Zurich:20261227T214500
-DTEND;TZID=Europe/Zurich:20261227T231500
-SUMMARY:Luke Humphries - Ritchie Edhouse (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Humphries vs. Ritchie Edhouse\nVORLÄUFIG: Die Reihenfolge ab der 2
- . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
- s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Luke Humphries - Ritchie Edhouse (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jermaine-wattimena-3-runde@darts-wm-2027
-DTSTAMP:20261223T205458Z
-LAST-MODIFIED:20261223T205458Z
-DTSTART;TZID=Europe/Zurich:20261227T231500
-DTEND;TZID=Europe/Zurich:20261227T235900
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261227T164500
+DTEND;TZID=Europe/Zurich:20261227T181500
 SUMMARY:Jermaine Wattimena - Adam Gawlas (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nJermaine Wattimena vs. Adam Gawlas\nVORLÄUFIG: Die Reihenfolge ab der 2
@@ -126,10 +106,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:martin-schindler-3-runde@darts-wm-2027
-DTSTAMP:20261221T200539Z
-LAST-MODIFIED:20261221T200539Z
-DTSTART;TZID=Europe/Zurich:20261228T151500
-DTEND;TZID=Europe/Zurich:20261228T164500
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261227T231500
+DTEND;TZID=Europe/Zurich:20261227T235900
 SUMMARY:Martin Schindler - Krzysztof Ratajski (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nMartin Schindler vs. Krzysztof Ratajski\nVORLÄUFIG: Die Reihenfolge ab 
@@ -145,11 +125,71 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gian-van-veen-3-runde@darts-wm-2027
-DTSTAMP:20261222T215250Z
-LAST-MODIFIED:20261222T215250Z
+UID:niko-springer-3-runde@darts-wm-2027
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261228T134500
+DTEND;TZID=Europe/Zurich:20261228T151500
+SUMMARY:Niko Springer - Alan Soutar (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nNiko Springer vs. Alan Soutar\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
+ de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
+ ww.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Niko Springer - Alan Soutar (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ross-smith-3-runde@darts-wm-2027
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261228T151500
+DTEND;TZID=Europe/Zurich:20261228T164500
+SUMMARY:Ross Smith - Niels Zonneveld (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nRoss Smith vs. Niels Zonneveld\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
+ nde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://
+ www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ross Smith - Niels Zonneveld (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luke-humphries-3-runde@darts-wm-2027
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
 DTSTART;TZID=Europe/Zurich:20261228T164500
 DTEND;TZID=Europe/Zurich:20261228T181500
+SUMMARY:Luke Humphries - Ritchie Edhouse (3. Runde)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Humphries vs. Ritchie Edhouse\nVORLÄUFIG: Die Reihenfolge ab der 2
+ . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
+ s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Humphries - Ritchie Edhouse (3. Runde)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gian-van-veen-3-runde@darts-wm-2027
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261228T201500
+DTEND;TZID=Europe/Zurich:20261228T214500
 SUMMARY:Gian van Veen - Daryl Gurney (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nGian van Veen vs. Daryl Gurney\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
@@ -166,10 +206,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gary-anderson-3-runde@darts-wm-2027
-DTSTAMP:20261223T200951Z
-LAST-MODIFIED:20261223T200951Z
-DTSTART;TZID=Europe/Zurich:20261228T201500
-DTEND;TZID=Europe/Zurich:20261228T214500
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261228T214500
+DTEND;TZID=Europe/Zurich:20261228T231500
 SUMMARY:Gary Anderson - Justin Hood (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nGary Anderson vs. Justin Hood\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
@@ -185,31 +225,11 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ross-smith-3-runde@darts-wm-2027
-DTSTAMP:20261222T230800Z
-LAST-MODIFIED:20261222T230800Z
-DTSTART;TZID=Europe/Zurich:20261228T214500
-DTEND;TZID=Europe/Zurich:20261228T231500
-SUMMARY:Ross Smith - Niels Zonneveld (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nRoss Smith vs. Niels Zonneveld\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
- nde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://
- www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ross Smith - Niels Zonneveld (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:stephen-bunting-3-runde@darts-wm-2027
-DTSTAMP:20261222T200737Z
-LAST-MODIFIED:20261222T200737Z
-DTSTART;TZID=Europe/Zurich:20261228T231500
-DTEND;TZID=Europe/Zurich:20261228T235900
+DTSTAMP:20261223T231041Z
+LAST-MODIFIED:20261223T231041Z
+DTSTART;TZID=Europe/Zurich:20261229T151500
+DTEND;TZID=Europe/Zurich:20261229T164500
 SUMMARY:Stephen Bunting - Raymond van Barneveld (3. Runde)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nStephen Bunting vs. Raymond van Barneveld\nVORLÄUFIG: Die Reihenfolge a
@@ -221,26 +241,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Stephen Bunting - Raymond van Barneveld (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:niko-springer-3-runde@darts-wm-2027
-DTSTAMP:20261223T155425Z
-LAST-MODIFIED:20261223T155425Z
-DTSTART;TZID=Europe/Zurich:20261229T134500
-DTEND;TZID=Europe/Zurich:20261229T151500
-SUMMARY:Niko Springer - Alan Soutar (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nNiko Springer vs. Alan Soutar\nVORLÄUFIG: Die Reihenfolge ab der 2. Run
- de kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://w
- ww.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Niko Springer - Alan Soutar (3. Runde)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
