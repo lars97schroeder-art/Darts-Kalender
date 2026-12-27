@@ -495,6 +495,24 @@
       "time": "14:45",
       "src": "darts1.de",
       "updated": "20261227T153239Z"
+    },
+    "Rob Cross|1. Runde": {
+      "player": "Rob Cross",
+      "opponent": "Derek Coulson",
+      "round": "1. Runde",
+      "date": "2026-12-14",
+      "time": "21:15",
+      "src": "darts1.de",
+      "updated": "20261227T204807Z"
+    },
+    "Rob Cross|3. Runde": {
+      "player": "Rob Cross",
+      "opponent": "Callan Rydz",
+      "round": "3. Runde",
+      "date": "2026-12-27",
+      "time": "16:45",
+      "src": "darts1.de",
+      "updated": "20261227T204807Z"
     }
   }
 }
