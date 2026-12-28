@@ -51,6 +51,16 @@ def round_from_date(d):
             date(2027, 1, 3): "Finale"}.get(d)  # 29./30.12. nicht eindeutig
 
 
+def round_from_number(n):
+    """Runde aus der Spielnummer im Turnierbaum (128 Spieler), unabhängig davon,
+    wie die Seite die Runde nennt: 1–64 = 1. Runde, 65–96 = 2. Runde, 97–112 = 3. Runde,
+    113–120 = Achtelfinale, 121–124 = Viertelfinale, 125–126 = Halbfinale, 127 = Finale."""
+    for last, name in zip((64, 96, 112, 120, 124, 126, 127), ROUND_ORDER):
+        if 1 <= n <= last:
+            return name
+    return None
+
+
 def round_from_label(text):
     t = text.lower()
     if "halbfinal" in t:
@@ -73,7 +83,7 @@ def round_from_label(text):
 # mit Zeilen <tr id="SpielNN"><td>A</td><td>21:15 Uhr | 3:2</td><td>B</td></tr>
 EVENT_RE = re.compile(r'<time[^>]*datetime="(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)".*?'
                       r'itemprop="name"[^>]*>(.*?)</span>(.*?)(?=<p class="event"|\Z)', re.S)
-ROW_RE = re.compile(r'<tr id="Spiel\d+">\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>', re.S)
+ROW_RE = re.compile(r'<tr id="Spiel(\d+)">\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>', re.S)
 MATCH_TIME_RE = re.compile(r"\b([01]?\d|2[0-3]):([0-5]\d)\b")
 
 
@@ -100,7 +110,7 @@ def source_darts1(html):
         rounds = session_rounds(text(label), len(rows))
         sess = datetime(day.year, day.month, day.day, int(hh), int(mm))
         gap = 180 // (len(rows) - 1) if len(rows) > 1 else 0
-        for i, (a, mid, b) in enumerate(rows):
+        for i, (num, a, mid, b) in enumerate(rows):
             a, b, mid = text(a), text(b), text(mid)
             if not a or not b or re.search(r"sieger|winner|verlierer|\bTBA\b", a + " " + b, re.I):
                 continue
@@ -114,7 +124,7 @@ def source_darts1(html):
                 t = f"{int(tm.group(1)):02d}:{tm.group(2)}"
             else:  # schon gespielt (Ergebnis statt Uhrzeit): Zeit aus Position schätzen
                 t = (sess + timedelta(minutes=15 + i * gap)).strftime("%H:%M")
-            rnd = rounds[i] or round_from_date(day)
+            rnd = round_from_number(int(num)) or rounds[i] or round_from_date(day)
             score = re.fullmatch(r"(\d+)\s*:\s*(\d+)", mid) if not tm else None
             loser = None
             if score and int(score.group(1)) != int(score.group(2)):
