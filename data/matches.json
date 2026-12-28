@@ -552,12 +552,12 @@
     },
     "Gary Anderson|Achtelfinale": {
       "player": "Gary Anderson",
-      "opponent": "Gian van Veen oder Daryl Gurney",
+      "opponent": "Daryl Gurney",
       "round": "Achtelfinale",
       "date": "2026-12-30",
       "time": "16:45",
       "src": "darts1.de",
-      "updated": "20261228T175422Z"
+      "updated": "20261228T225022Z"
     },
     "Ross Smith|Achtelfinale": {
       "player": "Ross Smith",
@@ -576,6 +576,15 @@
       "time": "13:45",
       "src": "darts1.de",
       "updated": "20261228T212006Z"
+    },
+    "Ryan Joyce|2. Runde": {
+      "player": "Ryan Joyce",
+      "opponent": "Nitin Kumar",
+      "round": "2. Runde",
+      "date": "2026-12-23",
+      "time": "14:45",
+      "src": "darts1.de",
+      "updated": "20261228T225022Z"
     }
   }
 }
