@@ -513,6 +513,51 @@
       "time": "16:45",
       "src": "darts1.de",
       "updated": "20261227T204807Z"
+    },
+    "Rob Cross|Achtelfinale": {
+      "player": "Rob Cross",
+      "opponent": "Beau Greaves",
+      "round": "Achtelfinale",
+      "date": "2026-12-29",
+      "time": "21:45",
+      "src": "darts1.de",
+      "updated": "20261228T175422Z"
+    },
+    "Luke Littler|Achtelfinale": {
+      "player": "Luke Littler",
+      "opponent": "Cor Dekker",
+      "round": "Achtelfinale",
+      "date": "2026-12-29",
+      "time": "23:15",
+      "src": "darts1.de",
+      "updated": "20261228T175422Z"
+    },
+    "Jermaine Wattimena|Achtelfinale": {
+      "player": "Jermaine Wattimena",
+      "opponent": "Luke Humphries oder Ritchie Edhouse",
+      "round": "Achtelfinale",
+      "date": "2026-12-30",
+      "time": "13:45",
+      "src": "darts1.de",
+      "updated": "20261228T175422Z"
+    },
+    "Martin Schindler|Achtelfinale": {
+      "player": "Martin Schindler",
+      "opponent": "Andrew Gilding",
+      "round": "Achtelfinale",
+      "date": "2026-12-30",
+      "time": "15:15",
+      "src": "darts1.de",
+      "updated": "20261228T175422Z"
+    },
+    "Gary Anderson|Achtelfinale": {
+      "player": "Gary Anderson",
+      "opponent": "Gian van Veen oder Daryl Gurney",
+      "round": "Achtelfinale",
+      "date": "2026-12-30",
+      "time": "16:45",
+      "src": "darts1.de",
+      "updated": "20261228T175422Z"
     }
   }
 }
