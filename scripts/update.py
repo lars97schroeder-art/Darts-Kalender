@@ -62,7 +62,7 @@ def round_from_label(text):
     if "finale" in t:
         return "Finale"
     m = re.search(r"(\d)\.\s*runde", t)
-    if m and 1 <= int(m.group(1)) <= 3:
+    if m and 1 <= int(m.group(1)) <= 4:  # darts1.de nennt das Achtelfinale "4.Runde"
         return ROUND_ORDER[int(m.group(1)) - 1]
     return None
 
