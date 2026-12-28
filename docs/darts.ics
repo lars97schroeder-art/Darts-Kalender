@@ -206,6 +206,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:luke-humphries-achtelfinale@darts-wm-2027
+DTSTAMP:20261228T212006Z
+LAST-MODIFIED:20261228T212006Z
+DTSTART;TZID=Europe/Zurich:20261230T134500
+DTEND;TZID=Europe/Zurich:20261230T151500
+SUMMARY:Luke Humphries - Jermaine Wattimena (Achtelfinale)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Humphries vs. Jermaine Wattimena\nVORLÄUFIG: Die Reihenfolge ab de
+ r 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: h
+ ttps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Humphries - Jermaine Wattimena (Achtelfinale)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:martin-schindler-achtelfinale@darts-wm-2027
 DTSTAMP:20261228T175422Z
 LAST-MODIFIED:20261228T175422Z
