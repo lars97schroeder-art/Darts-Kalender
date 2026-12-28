@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:luke-humphries-3-runde@darts-wm-2027
-DTSTAMP:20261223T232550Z
-LAST-MODIFIED:20261223T232550Z
-DTSTART;TZID=Europe/Zurich:20261228T214500
-DTEND;TZID=Europe/Zurich:20261228T231500
-SUMMARY:Luke Humphries - Ritchie Edhouse (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Humphries vs. Ritchie Edhouse\nVORLÄUFIG: Die Reihenfolge ab der 2
- . Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: http
- s://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Luke Humphries - Ritchie Edhouse (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:max-hopp-3-runde@darts-wm-2027
 DTSTAMP:20261223T234053Z
 LAST-MODIFIED:20261223T234053Z
