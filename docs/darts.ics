@@ -246,4 +246,25 @@ DESCRIPTION:Gary Anderson (Achtelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ross-smith-achtelfinale@darts-wm-2027
+DTSTAMP:20261228T201957Z
+LAST-MODIFIED:20261228T201957Z
+DTSTART;TZID=Europe/Zurich:20261230T201500
+DTEND;TZID=Europe/Zurich:20261230T214500
+SUMMARY:Ross Smith (Achtelfinale)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGegner noch offen: Sieger aus Stephen Bunting oder Raymond van Barneveld
+ \nVORLÄUFIG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZei
+ t in Schweizer Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-st
+ artzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ross Smith (Achtelfinale)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
