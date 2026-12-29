@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ryan-joyce-3-runde@darts-wm-2027
-DTSTAMP:20261229T203825Z
-LAST-MODIFIED:20261229T203825Z
-DTSTART;TZID=Europe/Zurich:20261229T201500
-DTEND;TZID=Europe/Zurich:20261229T214500
-SUMMARY:Ryan Joyce - Michael van Gerwen (3. Runde)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nRyan Joyce vs. Michael van Gerwen\nVORLÄUFIG: Die Reihenfolge ab der 2.
-  Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https
- ://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ryan Joyce - Michael van Gerwen (3. Runde)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rob-cross-achtelfinale@darts-wm-2027
 DTSTAMP:20261228T175422Z
 LAST-MODIFIED:20261228T175422Z
@@ -202,6 +182,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ryan Joyce - Dave Chisnall (Achtelfinale)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rob-cross-viertelfinale@darts-wm-2027
+DTSTAMP:20261229T215335Z
+LAST-MODIFIED:20261229T215335Z
+DTSTART;TZID=Europe/Zurich:20270101T134500
+DTEND;TZID=Europe/Zurich:20270101T151500
+SUMMARY:Rob Cross (Viertelfinale)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGegner noch offen: Sieger aus Luke Littler oder Cor Dekker\nVORLÄUFIG: 
+ Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweizer
+  Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rob Cross (Viertelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
