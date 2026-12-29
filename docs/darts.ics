@@ -186,6 +186,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:luke-littler-viertelfinale@darts-wm-2027
+DTSTAMP:20261229T230900Z
+LAST-MODIFIED:20261229T230900Z
+DTSTART;TZID=Europe/Zurich:20270101T134500
+DTEND;TZID=Europe/Zurich:20270101T151500
+SUMMARY:Luke Littler - Rob Cross (Viertelfinale)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Littler vs. Rob Cross\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
+ darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Littler - Rob Cross (Viertelfinale)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rob-cross-viertelfinale@darts-wm-2027
 DTSTAMP:20261229T215335Z
 LAST-MODIFIED:20261229T215335Z
