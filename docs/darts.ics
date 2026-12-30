@@ -46,13 +46,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spiel121@darts-wm-2027
-DTSTAMP:20261230T124817Z
-LAST-MODIFIED:20261230T124817Z
+DTSTAMP:20261230T235621Z
+LAST-MODIFIED:20261230T235621Z
 DTSTART;TZID=Europe/Zurich:20270101T134500
 DTEND;TZID=Europe/Zurich:20270101T151500
-SUMMARY:Luke Littler - Rob Cross (Viertelfinale)
+SUMMARY:Ryan Joyce - Alan Soutar (Viertelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Littler vs. Rob Cross\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ \nRyan Joyce vs. Alan Soutar\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
  kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
  darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
@@ -60,36 +60,16 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Luke Littler - Rob Cross (Viertelfinale)
+DESCRIPTION:Ryan Joyce - Alan Soutar (Viertelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spiel122@darts-wm-2027
-DTSTAMP:20261230T214056Z
-LAST-MODIFIED:20261230T214056Z
+DTSTAMP:20261230T235621Z
+LAST-MODIFIED:20261230T235621Z
 DTSTART;TZID=Europe/Zurich:20270101T154500
 DTEND;TZID=Europe/Zurich:20270101T171500
-SUMMARY:Luke Humphries - Andrew Gilding (Viertelfinale)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nLuke Humphries vs. Andrew Gilding\nVORLÄUFIG: Die Reihenfolge ab der 2.
-  Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https
- ://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Luke Humphries - Andrew Gilding (Viertelfinale)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:spiel123@darts-wm-2027
-DTSTAMP:20261230T204034Z
-LAST-MODIFIED:20261230T204034Z
-DTSTART;TZID=Europe/Zurich:20270101T201500
-DTEND;TZID=Europe/Zurich:20270101T214500
 SUMMARY:Ross Smith - Gary Anderson (Viertelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nRoss Smith vs. Gary Anderson\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
@@ -105,14 +85,34 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:spiel123@darts-wm-2027
+DTSTAMP:20261230T235621Z
+LAST-MODIFIED:20261230T235621Z
+DTSTART;TZID=Europe/Zurich:20270101T201500
+DTEND;TZID=Europe/Zurich:20270101T214500
+SUMMARY:Luke Humphries - Andrew Gilding (Viertelfinale)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nLuke Humphries vs. Andrew Gilding\nVORLÄUFIG: Die Reihenfolge ab der 2.
+  Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https
+ ://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Luke Humphries - Andrew Gilding (Viertelfinale)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:spiel124@darts-wm-2027
-DTSTAMP:20261230T234117Z
-LAST-MODIFIED:20261230T234117Z
+DTSTAMP:20261230T235621Z
+LAST-MODIFIED:20261230T235621Z
 DTSTART;TZID=Europe/Zurich:20270101T221500
 DTEND;TZID=Europe/Zurich:20270101T234500
-SUMMARY:Ryan Joyce - Alan Soutar (Viertelfinale)
+SUMMARY:Luke Littler - Rob Cross (Viertelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nRyan Joyce vs. Alan Soutar\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ \nLuke Littler vs. Rob Cross\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
  kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
  darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
@@ -120,7 +120,7 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ryan Joyce - Alan Soutar (Viertelfinale)
+DESCRIPTION:Luke Littler - Rob Cross (Viertelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
