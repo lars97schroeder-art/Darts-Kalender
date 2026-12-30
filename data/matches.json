@@ -108,15 +108,6 @@
       "src": "darts1.de",
       "updated": "20261230T124817Z"
     },
-    "Spiel046": {
-      "player": "Jermaine Wattimena",
-      "opponent": "Jesus Salate",
-      "round": "1. Runde",
-      "date": "2026-12-17",
-      "time": "21:15",
-      "src": "darts1.de",
-      "updated": "20261230T124817Z"
-    },
     "Spiel048": {
       "player": "Ricky Evans",
       "opponent": "Darryl Pilgrim",
@@ -297,15 +288,6 @@
       "src": "darts1.de",
       "updated": "20261230T164023Z"
     },
-    "Spiel097": {
-      "player": "Jermaine Wattimena",
-      "opponent": "Adam Gawlas",
-      "round": "3. Runde",
-      "date": "2026-12-27",
-      "time": "13:45",
-      "src": "darts1.de",
-      "updated": "20261230T124817Z"
-    },
     "Spiel099": {
       "player": "Rob Cross",
       "opponent": "Callan Rydz",
@@ -478,13 +460,13 @@
       "updated": "20261230T124817Z"
     },
     "Spiel122": {
-      "player": "Andrew Gilding",
-      "opponent": "Luke Humphries oder Jermaine Wattimena",
+      "player": "Luke Humphries",
+      "opponent": "Andrew Gilding",
       "round": "Viertelfinale",
       "date": "2027-01-01",
       "time": "15:45",
       "src": "darts1.de",
-      "updated": "20261230T155519Z"
+      "updated": "20261230T214056Z"
     },
     "Spiel123": {
       "player": "Ross Smith",

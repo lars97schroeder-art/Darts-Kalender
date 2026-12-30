@@ -106,22 +106,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spiel122@darts-wm-2027
-DTSTAMP:20261230T155519Z
-LAST-MODIFIED:20261230T155519Z
+DTSTAMP:20261230T214056Z
+LAST-MODIFIED:20261230T214056Z
 DTSTART;TZID=Europe/Zurich:20270101T154500
 DTEND;TZID=Europe/Zurich:20270101T171500
-SUMMARY:Andrew Gilding (Viertelfinale)
+SUMMARY:Luke Humphries - Andrew Gilding (Viertelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Luke Humphries oder Jermaine Wattimena\nVO
- RLÄUFIG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in
-  Schweizer Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startz
- eiten.php
+ \nLuke Humphries vs. Andrew Gilding\nVORLÄUFIG: Die Reihenfolge ab der 2.
+  Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https
+ ://www.darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Andrew Gilding (Viertelfinale)
+DESCRIPTION:Luke Humphries - Andrew Gilding (Viertelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
