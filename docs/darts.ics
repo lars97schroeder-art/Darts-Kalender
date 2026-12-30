@@ -165,4 +165,25 @@ DESCRIPTION:Andrew Gilding (Viertelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:spiel123@darts-wm-2027
+DTSTAMP:20261230T164023Z
+LAST-MODIFIED:20261230T164023Z
+DTSTART;TZID=Europe/Zurich:20270101T201500
+DTEND;TZID=Europe/Zurich:20270101T214500
+SUMMARY:Gary Anderson (Viertelfinale)
+DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
+ \nGegner noch offen: Sieger aus Ross Smith oder Stephen Bunting\nVORLÄUFI
+ G: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schwei
+ zer Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.p
+ hp
+LOCATION:Alexandra Palace\, London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gary Anderson (Viertelfinale)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
