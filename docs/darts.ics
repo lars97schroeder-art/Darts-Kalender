@@ -26,9 +26,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:spiel120@darts-wm-2027
-DTSTAMP:20261230T221104Z
-LAST-MODIFIED:20261230T221104Z
-DTSTART;TZID=Europe/Zurich:20261230T230000
+DTSTAMP:20261230T234117Z
+LAST-MODIFIED:20261230T234117Z
+DTSTART;TZID=Europe/Zurich:20261230T231500
 DTEND;TZID=Europe/Zurich:20261230T235900
 SUMMARY:Ryan Joyce - Dave Chisnall (Achtelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
@@ -106,21 +106,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spiel124@darts-wm-2027
-DTSTAMP:20261230T204034Z
-LAST-MODIFIED:20261230T204034Z
+DTSTAMP:20261230T234117Z
+LAST-MODIFIED:20261230T234117Z
 DTSTART;TZID=Europe/Zurich:20270101T221500
 DTEND;TZID=Europe/Zurich:20270101T234500
-SUMMARY:Alan Soutar (Viertelfinale)
+SUMMARY:Ryan Joyce - Alan Soutar (Viertelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Ryan Joyce oder Dave Chisnall\nVORLÄUFIG:
-  Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweize
- r Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nRyan Joyce vs. Alan Soutar\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde 
+ kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.
+ darts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Alan Soutar (Viertelfinale)
+DESCRIPTION:Ryan Joyce - Alan Soutar (Viertelfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
