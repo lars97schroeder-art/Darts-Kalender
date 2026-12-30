@@ -1,8 +1,11 @@
 name: Kalender aktualisieren
 
-# GitHub startet Zeitpläne oft nur alle paar Stunden. Deshalb läuft jeder Lauf
-# knapp 6 Stunden, aktualisiert 14–18 Uhr und 21–02 Uhr alle 15 Minuten und
-# startet sich am Ende selbst neu. Der Zeitplan unten ist nur die Absicherung, falls die Kette abreißt.
+# Während der WM (1. Dezember bis 4. Januar, 3 Uhr): Jeder Lauf bleibt knapp
+# 6 Stunden aktiv, aktualisiert 14–18 Uhr und 21–02 Uhr (Schweizer Zeit) alle
+# 15 Minuten und startet sich am Ende selbst neu.
+# Außerhalb der WM (Winterpause): Läufe beenden sich sofort. Der Zeitplan unten
+# weckt das Ganze am 1. Dezember wieder auf. Einmal im Monat wird eine kleine
+# Datei gespeichert, damit GitHub den Zeitplan nicht wegen Inaktivität abschaltet.
 on:
   schedule:
     - cron: "17 */3 * * *"
@@ -25,17 +28,41 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+      - name: WM-Zeitraum prüfen
+        id: season
+        run: |
+          m=$(TZ=Europe/Zurich date +%-m); d=$(TZ=Europe/Zurich date +%-d); h=$(TZ=Europe/Zurich date +%-H)
+          if [ $m -eq 12 ] || { [ $m -eq 1 ] && { [ $d -lt 4 ] || { [ $d -eq 4 ] && [ $h -lt 3 ]; }; }; }; then
+            echo "active=true" >> "$GITHUB_OUTPUT"; echo "WM-Zeitraum – Aktualisierung läuft."
+          else
+            echo "active=false" >> "$GITHUB_OUTPUT"; echo "Winterpause – nächster Start am 1. Dezember."
+          fi
+      - name: Winterpause – monatliches Lebenszeichen
+        if: steps.season.outputs.active == 'false'
+        run: |
+          month=$(date +%Y-%m)
+          if [ "$(cat data/lebenszeichen.txt 2>/dev/null)" != "$month" ]; then
+            echo "$month" > data/lebenszeichen.txt
+            git config user.name "kalender-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/lebenszeichen.txt && git commit -q -m "Winterpause: Lebenszeichen $month" && git push -q
+          fi
       - uses: actions/setup-python@v5
+        if: steps.season.outputs.active == 'true'
         with:
           python-version: "3.12"
       - name: Aktualisieren (14–18 und 21–02 Uhr alle 15 Minuten)
+        if: steps.season.outputs.active == 'true'
         run: |
           git config user.name "kalender-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           end=$((SECONDS + 20400))
           while true; do
-            h=$(TZ=Europe/Zurich date +%-H)
-            # Nur 14–18 Uhr und 21–02 Uhr (Schweizer Zeit) aktualisieren, sonst nur warten
+            m=$(TZ=Europe/Zurich date +%-m); d=$(TZ=Europe/Zurich date +%-d); h=$(TZ=Europe/Zurich date +%-H)
+            if [ $m -eq 1 ] && { [ $d -gt 4 ] || { [ $d -eq 4 ] && [ $h -ge 3 ]; }; }; then
+              echo "WM vorbei – Winterpause."; break
+            fi
+            # Nur 14–18 Uhr und 21–02 Uhr aktualisieren, sonst nur warten
             if [ $h -ge 14 -a $h -lt 18 ] || [ $h -ge 21 ] || [ $h -lt 2 ]; then
               git pull -q --rebase origin main || true
               python scripts/update.py || echo "Fehler im Skript – nächster Versuch in 15 Minuten"
@@ -51,7 +78,12 @@ jobs:
             sleep 900
           done
       - name: Nächsten Lauf starten
-        if: always()
+        if: always() && steps.season.outputs.active == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY"
+        run: |
+          m=$(TZ=Europe/Zurich date +%-m); d=$(TZ=Europe/Zurich date +%-d); h=$(TZ=Europe/Zurich date +%-H)
+          if [ $m -eq 1 ] && { [ $d -gt 4 ] || { [ $d -eq 4 ] && [ $h -ge 3 ]; }; }; then
+            echo "WM vorbei – kein neuer Lauf bis Dezember."; exit 0
+          fi
+          gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY"

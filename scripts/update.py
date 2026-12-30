@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut docs/darts.ics für die PDC Darts-WM 2026/27.
+"""Baut docs/darts.ics für die PDC Darts-WM (jedes Jahr Dezember/Januar).
 
 Quelle: darts1.de/Startzeiten (Uhrzeit je Match; deutsche Zeit = Schweizer Zeit).
 Bekannte Matches stehen in data/matches.json. Gefundenes ergänzt oder
@@ -22,7 +22,15 @@ MATCHES = ROOT / "data" / "matches.json"
 NAMES = ROOT / "data" / "names.json"
 RANKING = ROOT / "data" / "ranking.json"
 ICS = ROOT / "docs" / "darts.ics"
-FIRST_DAY, LAST_DAY = date(2026, 12, 11), date(2027, 1, 3)
+def season(today=None):
+    """WM-Saison: Startjahr Y, Zeitraum 1. Dezember Y bis 5. Januar Y+1."""
+    today = today or datetime.now(ZoneInfo("Europe/Zurich")).date()
+    y = today.year if today.month >= 7 else today.year - 1
+    return y, date(y, 12, 1), date(y + 1, 1, 5)
+
+
+SEASON, FIRST_DAY, LAST_DAY = season()
+SEASON_NAME = f"{SEASON}/{(SEASON + 1) % 100:02d}"
 DARTS1 = "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php"
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 "
       "(KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1")
@@ -38,17 +46,6 @@ def name_key(s):
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
     return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", errors="replace")
-
-
-def round_from_date(d):
-    if d <= date(2026, 12, 19):
-        return "1. Runde"
-    if d <= date(2026, 12, 23):
-        return "2. Runde"
-    if d <= date(2026, 12, 28):
-        return "3. Runde"
-    return {date(2027, 1, 1): "Viertelfinale", date(2027, 1, 2): "Halbfinale",
-            date(2027, 1, 3): "Finale"}.get(d)  # 29./30.12. nicht eindeutig
 
 
 def round_from_number(n):
@@ -124,7 +121,7 @@ def source_darts1(html):
                 t = f"{int(tm.group(1)):02d}:{tm.group(2)}"
             else:  # schon gespielt (Ergebnis statt Uhrzeit): Zeit aus Position schätzen
                 t = (sess + timedelta(minutes=15 + i * gap)).strftime("%H:%M")
-            rnd = round_from_number(int(num)) or rounds[i] or round_from_date(day)
+            rnd = round_from_number(int(num)) or rounds[i]
             score = re.fullmatch(r"(\d+)\s*:\s*(\d+)", mid) if not tm else None
             loser = None
             if score and int(score.group(1)) != int(score.group(2)):
@@ -278,7 +275,7 @@ def full_names(raw, overrides):
 def build_ics(store, now_local, shown):
     out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wm-kalender//DE",
            "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-           "X-WR-CALNAME:Darts-WM 2026/27", "X-WR-TIMEZONE:Europe/Zurich",
+           f"X-WR-CALNAME:Darts-WM {SEASON_NAME}", "X-WR-TIMEZONE:Europe/Zurich",
            "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"] + VTIMEZONE
     for key, m in sorted(store.items(), key=lambda kv: (kv[1]["date"], kv[1]["time"], kv[0])):
         start = datetime.strptime(f"{m['date']} {m['time']}", "%Y-%m-%d %H:%M")
@@ -294,11 +291,11 @@ def build_ics(store, now_local, shown):
         title = f"{m['player']} ({m['round']})" if open_opp else f"{m['player']} - {m['opponent']} ({m['round']})"
         tentative = m["round"] != "1. Runde"
         note = "VORLÄUFIG: Die Reihenfolge ab der 2. Runde kann sich noch ändern.\n" if tentative else ""
-        desc = ("PDC World Darts Championship 2026/27, Alexandra Palace London.\n"
+        desc = (f"PDC World Darts Championship {SEASON_NAME}, Alexandra Palace London.\n"
                 + (f"Gegner noch offen: Sieger aus {m['opponent']}\n" if open_opp
                    else f"{m['player']} vs. {m['opponent']}\n") + note +
                 f"Zeit in Schweizer Lokalzeit. Quelle: {DARTS1}")
-        uid = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-") + "@darts-wm-2027"
+        uid = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-") + f"@darts-wm-{SEASON + 1}"
         out += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{m['updated']}", f"LAST-MODIFIED:{m['updated']}",
                 f"DTSTART;TZID=Europe/Zurich:{start:%Y%m%dT%H%M%S}",
                 f"DTEND;TZID=Europe/Zurich:{end:%Y%m%dT%H%M%S}",
@@ -332,6 +329,10 @@ def main():
         cfg["letzte_top"] = top
         PLAYERS.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Top {top_n} noch im Turnier: {', '.join(top)}")
+    field = {name_key(x) for r in raw for x in (r["a"], r["b"]) if "/" not in x}
+    missing = [p for p in always if field and name_key(p) not in field]
+    if missing:
+        print(f"HINWEIS: Nicht im WM-Feld {SEASON_NAME}: {', '.join(missing)} – data/players.json prüfen.")
     players = always + [p for p in top if name_key(p) not in {name_key(x) for x in always}]
     found = assign(raw, players)
     print(f"{len(found)} Matches unserer Spieler:")
