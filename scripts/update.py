@@ -131,7 +131,7 @@ def source_darts1(html):
                 loser = "b" if int(score.group(1)) > int(score.group(2)) else "a"
             if rnd:
                 out.append({"a": a, "b": b, "round": rnd, "date": d, "time": t, "src": "darts1.de",
-                            "loser": loser})
+                            "loser": loser, "num": int(num)})
     return out
 
 
@@ -181,29 +181,35 @@ def assign(raw, players):
         me = min(tracked, key=rank.get)
         opp = r["b"] if me == ka else r["a"]
         out.append({"player": pretty[me], "opponent": pretty.get(name_key(opp), opp),
-                    "round": r["round"], "date": r["date"], "time": r["time"], "src": r["src"]})
+                    "round": r["round"], "date": r["date"], "time": r["time"], "src": r["src"],
+                    "num": r["num"]})
     return out
 
 
+FIELDS = ("player", "opponent", "round", "date", "time")
+
+
 def merge(store, found, now):
-    changed, seen = False, set()
+    """Kalender jedes Mal komplett aus der Seite neu aufbauen. Schlüssel ist die feste
+    Spielnummer im Turnierbaum (Spiel001–Spiel127): ändert sich Gegner, Zeit oder
+    Reihenfolge, wird derselbe Termin aktualisiert statt ein neuer angelegt.
+    Liefert die Seite nichts, bleibt der alte Stand."""
+    if not found:
+        return store, False
+    new = {}
     for f in found:
-        key = f"{f['player']}|{f['round']}"
-        if key in seen:
+        key = f"Spiel{f['num']:03d}"
+        if key in new:
             continue
-        seen.add(key)
-        # dasselbe Match unter anderem Schlüssel entfernen (keine Doppelten)
-        for k in [k for k, m in store.items() if k != key and m["date"] == f["date"]
-                  and {m["player"], m["opponent"]} == {f["player"], f["opponent"]}]:
-            del store[k]
-            changed = True
         old = store.get(key)
-        if old and all(old.get(x) == f[x] for x in ("player", "opponent", "round", "date", "time")):
-            continue
-        print("NEU:" if not old else "GEÄNDERT:", key, f)
-        store[key] = {**f, "updated": now}
-        changed = True
-    return changed
+        if old and all(old.get(x) == f[x] for x in FIELDS):
+            new[key] = old
+        else:
+            print("NEU:" if not old else "GEÄNDERT:", key, {x: f[x] for x in FIELDS})
+            new[key] = {x: f[x] for x in FIELDS + ("src",)} | {"updated": now}
+    for k in sorted(set(store) - set(new)):
+        print("ENTFERNT:", k, {x: store[k].get(x) for x in FIELDS})
+    return new, new != store
 
 
 # -------------------------------------------------------------- Kalender
@@ -335,7 +341,8 @@ def main():
         print("WARNUNG: Nichts erkannt – Kalender bleibt auf dem letzten Stand.")
 
     now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    if merge(store, found, now):
+    store, changed = merge(store, found, now)
+    if changed:
         MATCHES.write_text(json.dumps({"matches": store}, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
     ICS.parent.mkdir(exist_ok=True)
