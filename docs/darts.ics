@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:spiel117@darts-wm-2027
-DTSTAMP:20261230T124817Z
-LAST-MODIFIED:20261230T124817Z
-DTSTART;TZID=Europe/Zurich:20261230T164500
-DTEND;TZID=Europe/Zurich:20261230T181500
-SUMMARY:Gary Anderson - Daryl Gurney (Achtelfinale)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGary Anderson vs. Daryl Gurney\nVORLÄUFIG: Die Reihenfolge ab der 2. Ru
- nde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://
- www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gary Anderson - Daryl Gurney (Achtelfinale)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:spiel118@darts-wm-2027
 DTSTAMP:20261230T124817Z
 LAST-MODIFIED:20261230T124817Z
