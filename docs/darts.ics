@@ -25,26 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:spiel116@darts-wm-2027
-DTSTAMP:20261230T124817Z
-LAST-MODIFIED:20261230T124817Z
-DTSTART;TZID=Europe/Zurich:20261230T151500
-DTEND;TZID=Europe/Zurich:20261230T164500
-SUMMARY:Martin Schindler - Andrew Gilding (Achtelfinale)
-DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nMartin Schindler vs. Andrew Gilding\nVORLÄUFIG: Die Reihenfolge ab der 
- 2. Runde kann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: htt
- ps://www.darts1.de/dart-wm/dart-wm-startzeiten.php
-LOCATION:Alexandra Palace\, London
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Martin Schindler - Andrew Gilding (Achtelfinale)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:spiel117@darts-wm-2027
 DTSTAMP:20261230T124817Z
 LAST-MODIFIED:20261230T124817Z
