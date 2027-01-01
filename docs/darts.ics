@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:spiel122@darts-wm-2027
-DTSTAMP:20270101T142924Z
-LAST-MODIFIED:20270101T142924Z
-DTSTART;TZID=Europe/Zurich:20270101T153000
-DTEND;TZID=Europe/Zurich:20270101T170000
+DTSTAMP:20270101T154435Z
+LAST-MODIFIED:20270101T154435Z
+DTSTART;TZID=Europe/Zurich:20270101T164500
+DTEND;TZID=Europe/Zurich:20270101T181500
 SUMMARY:Ross Smith - Gary Anderson (Viertelfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
  \nRoss Smith vs. Gary Anderson\nVORLÄUFIG: Die Reihenfolge ab der 2. Rund
@@ -86,21 +86,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spiel125@darts-wm-2027
-DTSTAMP:20270101T141417Z
-LAST-MODIFIED:20270101T141417Z
+DTSTAMP:20270101T154435Z
+LAST-MODIFIED:20270101T154435Z
 DTSTART;TZID=Europe/Zurich:20270102T204500
 DTEND;TZID=Europe/Zurich:20270102T221500
-SUMMARY:Ryan Joyce (Halbfinale)
+SUMMARY:Ross Smith - Ryan Joyce (Halbfinale)
 DESCRIPTION:PDC World Darts Championship 2026/27\, Alexandra Palace London.
- \nGegner noch offen: Sieger aus Gary Anderson oder Ross Smith\nVORLÄUFIG:
-  Die Reihenfolge ab der 2. Runde kann sich noch ändern.\nZeit in Schweize
- r Lokalzeit. Quelle: https://www.darts1.de/dart-wm/dart-wm-startzeiten.php
+ \nRoss Smith vs. Ryan Joyce\nVORLÄUFIG: Die Reihenfolge ab der 2. Runde k
+ ann sich noch ändern.\nZeit in Schweizer Lokalzeit. Quelle: https://www.d
+ arts1.de/dart-wm/dart-wm-startzeiten.php
 LOCATION:Alexandra Palace\, London
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ryan Joyce (Halbfinale)
+DESCRIPTION:Ross Smith - Ryan Joyce (Halbfinale)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
