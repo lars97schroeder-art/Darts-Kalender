@@ -36,15 +36,6 @@
       "src": "darts1.de",
       "updated": "20261230T124817Z"
     },
-    "Spiel022": {
-      "player": "Rob Cross",
-      "opponent": "Derek Coulson",
-      "round": "1. Runde",
-      "date": "2026-12-14",
-      "time": "21:15",
-      "src": "darts1.de",
-      "updated": "20261230T124817Z"
-    },
     "Spiel023": {
       "player": "Ross Smith",
       "opponent": "Rusty Rodriguez",
@@ -216,15 +207,6 @@
       "src": "darts1.de",
       "updated": "20261230T124817Z"
     },
-    "Spiel099": {
-      "player": "Rob Cross",
-      "opponent": "Callan Rydz",
-      "round": "3. Runde",
-      "date": "2026-12-27",
-      "time": "16:45",
-      "src": "darts1.de",
-      "updated": "20261230T124817Z"
-    },
     "Spiel100": {
       "player": "Martin Schindler",
       "opponent": "Krzysztof Ratajski",
@@ -285,15 +267,6 @@
       "round": "3. Runde",
       "date": "2026-12-29",
       "time": "20:15",
-      "src": "darts1.de",
-      "updated": "20261230T124817Z"
-    },
-    "Spiel113": {
-      "player": "Rob Cross",
-      "opponent": "Beau Greaves",
-      "round": "Achtelfinale",
-      "date": "2026-12-29",
-      "time": "21:45",
       "src": "darts1.de",
       "updated": "20261230T124817Z"
     },
@@ -374,9 +347,9 @@
       "opponent": "Rob Cross",
       "round": "Viertelfinale",
       "date": "2027-01-01",
-      "time": "22:15",
+      "time": "23:15",
       "src": "darts1.de",
-      "updated": "20261230T235621Z"
+      "updated": "20270101T223010Z"
     },
     "Spiel125": {
       "player": "Ross Smith",
@@ -388,13 +361,13 @@
       "updated": "20270101T154435Z"
     },
     "Spiel126": {
-      "player": "Luke Humphries",
-      "opponent": "Luke Littler oder Rob Cross",
+      "player": "Luke Littler",
+      "opponent": "Luke Humphries",
       "round": "Halbfinale",
       "date": "2027-01-02",
       "time": "22:45",
       "src": "darts1.de",
-      "updated": "20270101T204501Z"
+      "updated": "20270101T223010Z"
     }
   }
 }
